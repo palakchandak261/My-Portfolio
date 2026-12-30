@@ -56,7 +56,7 @@ const EducationSection = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="mb-12">
-          <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-2">BACKGROUND</p>
+          <p className="inline-flex items-center gap-2 text-[10px] font-bold tracking-widest uppercase text-primary bg-primary/8 border border-primary/20 px-3 py-1.5 rounded-full mb-4">BACKGROUND</p>
           <div className="flex items-end gap-4 mb-4">
             <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
               My <span className="text-gradient">Education</span>
@@ -79,10 +79,10 @@ const EducationSection = () => {
                     <div className="absolute inset-0 rounded-xl bg-primary/20 animate-pulse-glow" />
                   )}
                 </div>
-                <div className="flex-1 glass border border-border rounded-2xl p-5 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1 card-shadow">
+                <div className="flex-1 glass border border-border rounded-2xl p-5 hover:border-primary/30 transition-all duration-300 hover:-translate-y-1.5 card-shadow hover:shadow-xl relative overflow-hidden">
                   <div className="flex items-start justify-between gap-3 flex-wrap">
                     <div className="flex-1 min-w-0">
-                      <p className="text-xs text-primary font-medium mb-1">{edu.period}</p>
+                      <p className="text-[10px] font-bold tracking-wider uppercase text-primary/80 mb-1">{edu.period}</p>
                       <h3 className="font-display font-bold text-base leading-snug group-hover:text-primary transition-colors">
                         {edu.degree}
                       </h3>
@@ -90,7 +90,7 @@ const EducationSection = () => {
                       <p className="text-xs text-muted-foreground/70 mt-0.5">{edu.location}</p>
                     </div>
                     <div className="flex-shrink-0">
-                      <span className={`inline-block text-xs font-bold px-3 py-1.5 rounded-xl bg-gradient-to-r ${edu.color} text-white shadow-md`}>
+                      <span className={`inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-gradient-to-r ${edu.color} text-white shadow-lg tracking-wide`}>
                         {edu.score}
                       </span>
                     </div>
@@ -106,4 +106,6 @@ const EducationSection = () => {
 };
 
 export default EducationSection;
+
+
 

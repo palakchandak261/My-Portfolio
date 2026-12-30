@@ -1,29 +1,29 @@
-import { useLocation } from "react-router-dom";
+﻿import { useLocation } from "react-router-dom";
 import { Link } from "react-router-dom";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Layers } from "lucide-react";
 
-/**
- * Navbar is only shown on the /projects page.
- * On the index page, the Sidebar handles navigation.
- * On mobile for the index page, the top bar is rendered inline in Index.tsx.
- */
 const Navbar = () => {
   const location = useLocation();
-  const isProjectsPage = location.pathname === "/projects";
-
-  if (!isProjectsPage) return null;
+  if (location.pathname !== "/projects") return null;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-xl border-b border-border">
-      <div className="container mx-auto flex items-center justify-between h-16 px-4">
+    <nav className="fixed top-0 left-0 right-0 z-50 glass-strong border-b border-border/60">
+      <div className="container mx-auto flex items-center justify-between h-15 px-6">
         <Link
           to="/"
-          className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors glass border border-border px-4 py-2 rounded-full"
+          className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors glass border border-border/70 px-4 py-2 rounded-full hover:border-primary/40 hover:-translate-y-0.5 duration-200"
         >
           <ArrowLeft size={14} /> Back to Portfolio
         </Link>
-        <span className="font-display text-xl font-bold text-gradient">PC</span>
-        <span className="text-sm text-primary font-medium">Projects</span>
+        <div className="flex items-center gap-2">
+          <div className="w-7 h-7 rounded-lg bg-gradient-primary flex items-center justify-center shadow-lg">
+            <Layers size={14} className="text-white" />
+          </div>
+          <span className="font-display text-base font-bold text-gradient">Palak Chandak</span>
+        </div>
+        <span className="text-xs font-semibold tracking-widest uppercase text-primary bg-primary/10 border border-primary/20 px-3 py-1.5 rounded-full">
+          Projects
+        </span>
       </div>
     </nav>
   );

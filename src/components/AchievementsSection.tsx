@@ -77,7 +77,7 @@ const AchievementsSection = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="mb-12">
-          <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-2">MILESTONES</p>
+          <p className="inline-flex items-center gap-2 text-[10px] font-bold tracking-widest uppercase text-primary bg-primary/8 border border-primary/20 px-3 py-1.5 rounded-full mb-4">MILESTONES</p>
           <div className="flex items-end gap-4 mb-4">
             <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
               My <span className="text-gradient">Achievements</span>
@@ -94,7 +94,7 @@ const AchievementsSection = () => {
             <button
               key={item.title}
               onClick={() => setSelected(item)}
-              className="group glass border border-border rounded-2xl p-6 hover:border-primary/40 transition-all duration-300 hover:-translate-y-2 card-shadow text-left cursor-pointer relative overflow-hidden"
+              className="group glass border border-border rounded-2xl p-6 hover:border-primary/35 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-xl card-shadow text-left cursor-pointer relative overflow-hidden"
             >
               <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
               <div className="relative z-10">
@@ -111,7 +111,7 @@ const AchievementsSection = () => {
                   {item.title}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-                <div className="mt-4 flex items-center gap-1.5 text-xs text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="mt-4 flex items-center gap-1.5 text-xs text-primary/80 font-medium opacity-0 group-hover:opacity-100 transition-all duration-200 group-hover:translate-y-0 translate-y-1">
                   <ImageIcon size={12} />
                   View Certificate
                 </div>
@@ -172,4 +172,6 @@ const AchievementsSection = () => {
 };
 
 export default AchievementsSection;
+
+
 

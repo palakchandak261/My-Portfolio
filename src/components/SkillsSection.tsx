@@ -1,4 +1,4 @@
-import { Code2, Layout, Server, Database, GitBranch, Wrench, Sparkles } from "lucide-react";
+﻿import { Code2, Layout, Server, Database, GitBranch, Wrench, Sparkles } from "lucide-react";
 
 const skillCategories = [
   {
@@ -102,7 +102,7 @@ const SkillsSection = () => {
           {skillCategories.map((cat) => (
             <div
               key={cat.title}
-              className={`group glass border border-border rounded-2xl p-5 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl card-shadow ${cat.glow} ${cat.border}`}
+              className={`group glass border border-border rounded-2xl p-5 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-2xl card-shadow ${cat.glow} ${cat.border} relative overflow-hidden`}
             >
               <div className="flex items-center gap-3 mb-5">
                 <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${cat.gradient} flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
@@ -142,7 +142,7 @@ const SkillsSection = () => {
             {currentlyLearning.map((item) => (
               <span
                 key={item.name}
-                className={`rounded-full bg-gradient-to-r ${item.color} px-3.5 py-1.5 text-xs font-semibold text-white`}
+                className={`rounded-full bg-gradient-to-r ${item.color} px-4 py-1.5 text-xs font-bold text-white shadow-lg tracking-wide`}
               >
                 {item.name}
               </span>
@@ -165,7 +165,7 @@ const SkillsSection = () => {
             {alsoFamiliarWith.map((item) => (
               <div
                 key={item.name}
-                className="group relative overflow-hidden glass border border-border rounded-full px-3.5 py-1.5 cursor-default transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/30"
+                className="group relative overflow-hidden glass border border-border/70 rounded-full px-3.5 py-1.5 cursor-default transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/35 hover:shadow-lg"
               >
                 <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 transition-opacity duration-200 rounded-full`} />
                 <span className="relative text-xs font-medium text-muted-foreground group-hover:text-foreground transition-colors duration-200">
@@ -181,3 +181,4 @@ const SkillsSection = () => {
 };
 
 export default SkillsSection;
+

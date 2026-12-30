@@ -1,12 +1,12 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Mail, Phone, MapPin, Github, Linkedin, Send, CheckCircle2 } from "lucide-react";
 
-// ── Formspree form ID ──────────────────────────────────────────────────────────
-// 1. Go to https://formspree.io → sign up free → New Form
+// â”€â”€ Formspree form ID â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// 1. Go to https://formspree.io â†’ sign up free â†’ New Form
 // 2. Replace "YOUR_FORM_ID" below with your actual form ID (e.g. "xpwzabcd")
 // 3. Formspree free tier = 50 submissions/month, no backend needed
 const FORMSPREE_ID = "YOUR_FORM_ID";
-// ──────────────────────────────────────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 const ContactSection = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -59,7 +59,7 @@ const ContactSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Section label + heading */}
         <div className="mb-12">
-          <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-2">GET IN TOUCH</p>
+          <p className="inline-flex items-center gap-2 text-[10px] font-bold tracking-widest uppercase text-primary bg-primary/8 border border-primary/20 px-3 py-1.5 rounded-full mb-4">GET IN TOUCH</p>
           <div className="flex items-end gap-4 mb-4">
             <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
               Let's <span className="text-gradient">Connect</span>
@@ -72,7 +72,7 @@ const ContactSection = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-10">
-          {/* Left — contact info */}
+          {/* Left â€” contact info */}
           <div className="space-y-5">
             {[
               {
@@ -102,7 +102,7 @@ const ContactSection = () => {
                 <Wrapper
                   key={item.label}
                   {...(item.href ? { href: item.href } : {})}
-                  className="group glass border border-border rounded-2xl p-5 flex items-center gap-4 hover:border-primary/40 transition-all duration-300 hover:-translate-y-1 card-shadow"
+                  className="group glass border border-border rounded-2xl p-5 flex items-center gap-4 hover:border-primary/35 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl card-shadow"
                 >
                   <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${item.gradient} flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
                     <item.icon size={20} className="text-white" />
@@ -132,7 +132,7 @@ const ContactSection = () => {
                     target={href.startsWith("mailto") ? undefined : "_blank"}
                     rel="noopener noreferrer"
                     aria-label={label}
-                    className="flex items-center gap-2 glass border border-border rounded-xl px-4 py-2.5 text-sm text-muted-foreground hover:text-primary hover:border-primary/40 transition-all duration-200"
+                    className="flex items-center gap-2 glass border border-border/70 rounded-xl px-4 py-2.5 text-sm text-muted-foreground hover:text-primary hover:border-primary/40 hover:bg-primary/5 transition-all duration-200 hover:-translate-y-0.5"
                   >
                     <Icon size={16} />
                     {label}
@@ -142,7 +142,7 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Right — contact form with Formspree */}
+          {/* Right â€” contact form with Formspree */}
           <div className="glass border border-border rounded-2xl p-6">
             <h3 className="font-display font-bold text-lg mb-1">Send a Message</h3>
             <p className="text-xs text-muted-foreground mb-5">
@@ -181,7 +181,7 @@ const ContactSection = () => {
                     value={form.name}
                     onChange={handleChange}
                     placeholder="Palak Chandak"
-                    className="w-full bg-secondary border border-border rounded-xl px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/30 transition-colors"
+                    className="input-field"
                   />
                 </div>
                 <div>
@@ -196,7 +196,7 @@ const ContactSection = () => {
                     value={form.email}
                     onChange={handleChange}
                     placeholder="you@example.com"
-                    className="w-full bg-secondary border border-border rounded-xl px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/30 transition-colors"
+                    className="input-field"
                   />
                 </div>
                 <div>
@@ -229,7 +229,7 @@ const ContactSection = () => {
                   {status === "sending" ? (
                     <>
                       <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                      Sending…
+                      Sendingâ€¦
                     </>
                   ) : (
                     <>
@@ -247,3 +247,5 @@ const ContactSection = () => {
 };
 
 export default ContactSection;
+
+

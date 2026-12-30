@@ -243,7 +243,7 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         {/* Heading */}
         <div className="mb-12">
-          <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-2">PORTFOLIO</p>
+          <p className="inline-flex items-center gap-2 text-[10px] font-bold tracking-widest uppercase text-primary bg-primary/8 border border-primary/20 px-3 py-1.5 rounded-full mb-4">PORTFOLIO</p>
           <div className="flex items-end gap-4 mb-4">
             <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
               Featured <span className="text-gradient">Projects</span>
@@ -265,7 +265,7 @@ const ProjectsSection = () => {
               className="group relative glass border border-border rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-3 card-3d"
             >
               {/* Featured badge */}
-              <div className="absolute top-3 left-3 z-10 flex items-center gap-1 bg-primary/90 text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow">
+              <div className="absolute top-3 left-3 z-10 flex items-center gap-1 bg-gradient-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg tracking-wide uppercase">
                 <Star size={10} className="fill-white" /> Featured
               </div>
 
@@ -294,7 +294,7 @@ const ProjectsSection = () => {
 
               <div className="p-5">
                 <div className="flex items-center gap-2 mb-2">
-                  <span className="text-xs text-primary font-medium bg-primary/10 px-2 py-0.5 rounded-md">{project.category}</span>
+                  <span className="text-[10px] font-bold tracking-wider uppercase text-primary bg-primary/12 border border-primary/20 px-2.5 py-0.5 rounded-full">{project.category}</span>
                   <span className="text-xs text-muted-foreground">{project.year}</span>
                 </div>
                 <h3 className="font-display text-lg font-bold mb-1 group-hover:text-primary transition-colors">{project.title}</h3>
@@ -302,7 +302,7 @@ const ProjectsSection = () => {
                 <ul className="space-y-1.5 mb-4">
                   {project.points.map((point, i) => (
                     <li key={i} className="text-xs text-muted-foreground flex gap-2">
-                      <span className="text-primary mt-0.5 flex-shrink-0">â–¹</span>
+                      <span className="text-primary mt-0.5 flex-shrink-0 text-[10px]">▸</span>
                       <span className="line-clamp-1">{point}</span>
                     </li>
                   ))}
@@ -373,7 +373,7 @@ const ProjectsSection = () => {
             View All 12 Projects <ArrowRight size={18} />
           </Link>
           <p className="text-xs text-muted-foreground mt-3 opacity-70">
-            Including Smart Kitchen System, Red Light Override &amp; MediSure
+            Full project archive including Smart Kitchen System, Red Light Override & MediSure
           </p>
         </div>
       </div>
@@ -382,6 +382,8 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
+
 
 
 

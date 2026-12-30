@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { ExternalLink, Github, ArrowRight, Star, Play } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -47,7 +47,27 @@ const featuredProjects = [
     ],
     github: "https://github.com/palakchandak261/WealthMap",
     color: "from-emerald-500 to-teal-600",
-    icon: "💰",
+    icon: "ðŸ’°",
+    featured: true,
+    rating: 5,
+    link: undefined as string | undefined,
+  },
+  {
+    id: "skillgraph-ai",
+    title: "SkillGraph AI",
+    subtitle: "Indian Career Intelligence Platform",
+    year: "2026",
+    category: "AI / Full-Stack",
+    tech: ["React", "TypeScript", "FastAPI", "Python", "spaCy", "NetworkX", "SQLite"],
+    description: "AI-powered career intelligence platform for Indian students — skill graph, gap analysis, demand forecasting, NLP skill extraction, and personalized learning roadmaps.",
+    points: [
+      "Skill graph with NetworkX — maps career paths, skill clusters, and lateral moves",
+      "NLP skill extraction from resumes using spaCy + custom ML pipeline",
+      "Demand forecasting, gap analysis, and AI-powered career recommendations",
+    ],
+    github: "https://github.com/palakchandak261/SkillGraph-AI",
+    color: "from-violet-500 to-indigo-600",
+    icon: "🧠",
     featured: true,
     rating: 5,
     link: undefined as string | undefined,
@@ -67,7 +87,7 @@ const featuredProjects = [
     ],
     github: "https://github.com/samarthdarak24-cpu/onion-spoilage",
     color: "from-amber-500 to-orange-600",
-    icon: "🧅",
+    icon: "ðŸ§…",
     featured: true,
     rating: 5,
     link: undefined as string | undefined,
@@ -88,7 +108,7 @@ const featuredProjects = [
     github: "https://github.com/sonali110806/TwinForge",
     imgSrc: "/projects/twinforge.png",
     color: "from-indigo-500 to-purple-600",
-    icon: "🤖",
+    icon: "ðŸ¤–",
     featured: true,
     rating: 5,
     link: undefined as string | undefined,
@@ -109,7 +129,7 @@ const featuredProjects = [
     github: "https://github.com/palakchandak261/Pocket-Court-App",
     imgSrc: "/projects/pocket-court.png",
     color: "from-purple-500 to-pink-600",
-    icon: "⚖️",
+    icon: "âš–ï¸",
     featured: false,
     rating: 5,
     link: undefined as string | undefined,
@@ -121,17 +141,17 @@ const featuredProjects = [
     year: "2026",
     category: "AI / NLP",
     tech: ["Python", "FastAPI", "DeBERTa", "MiniLM", "Docker", "SHA-256"],
-    description: "Upload any PDF, DOCX, or TXT — the system detects 7 types of contradictions using NLI transformers, scores semantic similarity, shows word-level diffs, and records every analysis on a SHA-256 blockchain.",
+    description: "Upload any PDF, DOCX, or TXT â€” the system detects 7 types of contradictions using NLI transformers, scores semantic similarity, shows word-level diffs, and records every analysis on a SHA-256 blockchain.",
     points: [
       "NLI contradiction detection using CrossEncoder nli-deberta-v3-base transformer",
       "7 contradiction types: Negation, Numeric, Temporal, Semantic, Logical, Entity",
-      "Custom SHA-256 blockchain — every analysis permanently recorded as immutable block",
+      "Custom SHA-256 blockchain â€” every analysis permanently recorded as immutable block",
     ],
     github: "https://github.com/palakchandak261/Contradiction-Ledger",
     link: "https://palakchandak25-contradiction-ledger.hf.space",
     imgSrc: "/projects/contradiction-ledger.png",
     color: "from-red-500 to-orange-500",
-    icon: "🔗",
+    icon: "ðŸ”—",
     featured: false,
     rating: 5,
   },
@@ -144,15 +164,15 @@ const featuredProjects = [
     tech: ["Node.js", "MySQL", "EJS", "Bootstrap 5", "Leaflet.js"],
     description: "Complete food ordering platform with live order tracking on a real map, animated scratch-card coupons, reward points system, and multiple payment options including UPI and QR code.",
     points: [
-      "Real-time order tracking with Leaflet.js — rider animating toward you over 30 seconds",
-      "Animated scratch cards with 7-day expiry and reward points (1000 pts = ₹50 OFF)",
+      "Real-time order tracking with Leaflet.js â€” rider animating toward you over 30 seconds",
+      "Animated scratch cards with 7-day expiry and reward points (1000 pts = â‚¹50 OFF)",
       "COD, UPI (PhonePe/GPay/Paytm), QR Code payments with live coupon validation",
     ],
     github: "https://github.com/palakchandak261/Foodie-Hub1",
     link: "https://foodiehub-ib7u.onrender.com",
     imgSrc: "/projects/foodie-hub.png",
     color: "from-orange-400 to-red-500",
-    icon: "🍕",
+    icon: "ðŸ•",
     featured: false,
     rating: 4,
   },
@@ -166,14 +186,14 @@ const featuredProjects = [
     description: "Interactive visualizer for BST, AVL, Red-Black, B-Tree, and B+ Tree with all logic in C++, bridged to Node.js via JSON pipe. Voice narration, step-by-step replay, and statistical comparison charts.",
     points: [
       "All tree logic in C++ bridged to Node.js via child_process stdin/stdout JSON pipe",
-      "Voice narration using Web Speech API — narrates every rotation, recoloring, split/merge",
+      "Voice narration using Web Speech API â€” narrates every rotation, recoloring, split/merge",
       "Quiz mode, preset scenarios, shareable URL, SVG export, keyboard shortcuts",
     ],
     github: "https://github.com/palakchandak261/Advanced-Tree-Rotation-Visualizer",
     link: "https://advanced-tree-rotation-visualizer-s.vercel.app",
     imgSrc: "/projects/tree-visualizer.png",
     color: "from-emerald-400 to-cyan-500",
-    icon: "🌳",
+    icon: "ðŸŒ³",
     featured: false,
     rating: 4,
   },
@@ -186,14 +206,14 @@ const featuredProjects = [
     tech: ["React 18", "TypeScript", "Tailwind CSS", "Vite"],
     description: "Browser-based OS simulator covering Paging, Interrupt Handling (SI/PI/TI), and FCFS CPU Scheduling across 3 phases with visual Gantt timeline, memory frame view, and page table.",
     points: [
-      "3 phases: basic execution → paging + interrupts → multiprogramming with FCFS scheduling",
-      "Visual Gantt CPU timeline, physical memory frame view, virtual→physical page table",
-      "Pure TypeScript simulator engine — zero external dependencies for OS logic",
+      "3 phases: basic execution â†’ paging + interrupts â†’ multiprogramming with FCFS scheduling",
+      "Visual Gantt CPU timeline, physical memory frame view, virtualâ†’physical page table",
+      "Pure TypeScript simulator engine â€” zero external dependencies for OS logic",
     ],
     github: "https://github.com/palakchandak261/os-control-panel",
     imgSrc: "/projects/os-simulator.png",
     color: "from-blue-500 to-cyan-500",
-    icon: "🖥️",
+    icon: "ðŸ–¥ï¸",
     featured: false,
     rating: 4,
     link: undefined as string | undefined,
@@ -229,7 +249,7 @@ const ProjectsSection = () => {
             <div className="h-1 flex-1 max-w-xs bg-gradient-primary rounded-full mb-3 hidden sm:block" />
           </div>
           <p className="text-muted-foreground max-w-xl">
-            From AI systems and mobile apps to full-stack platforms — projects that solve real problems.
+            From AI systems and mobile apps to full-stack platforms â€” projects that solve real problems.
           </p>
         </div>
 
@@ -280,7 +300,7 @@ const ProjectsSection = () => {
                 <ul className="space-y-1.5 mb-4">
                   {project.points.map((point, i) => (
                     <li key={i} className="text-xs text-muted-foreground flex gap-2">
-                      <span className="text-primary mt-0.5 flex-shrink-0">▹</span>
+                      <span className="text-primary mt-0.5 flex-shrink-0">â–¹</span>
                       <span className="line-clamp-1">{point}</span>
                     </li>
                   ))}
@@ -348,7 +368,7 @@ const ProjectsSection = () => {
             to="/projects"
             className="inline-flex items-center gap-2.5 btn-shimmer text-white px-9 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
           >
-            View All 11 Projects <ArrowRight size={18} />
+            View All 12 Projects <ArrowRight size={18} />
           </Link>
           <p className="text-xs text-muted-foreground mt-3 opacity-70">
             Including Smart Kitchen System, Red Light Override &amp; MediSure
@@ -360,3 +380,5 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
+

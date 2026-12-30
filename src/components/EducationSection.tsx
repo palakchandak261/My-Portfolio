@@ -1,20 +1,20 @@
-import { GraduationCap, Award } from "lucide-react";
+﻿import { GraduationCap, Award } from "lucide-react";
 
 const education = [
   {
     icon: GraduationCap,
     degree: "B.Tech Computer Engineering",
     institution: "Vishwakarma Institute of Technology, Pune",
-    period: "2024 – Present",
-    score: "CGPA: 8.82",
+    period: "2024 â€“ Present",
+    score: "CGPA: 8.95",
     location: "Pune, Maharashtra",
     color: "from-indigo-500 to-purple-600",
   },
   {
     icon: Award,
-    degree: "XII (Science — PCM)",
+    degree: "XII (Science â€” PCM)",
     institution: "MJ College, Jalgaon",
-    period: "2022 – 2024",
+    period: "2022 â€“ 2024",
     score: "83.33%",
     location: "Jalgaon, Maharashtra",
     color: "from-pink-500 to-rose-600",
@@ -41,8 +41,8 @@ const education = [
     icon: Award,
     degree: "X (SSC)",
     institution: "PNL Kanya School, Jalgaon",
-    period: "2021 – 2022",
-    score: "97% — 3rd District Topper",
+    period: "2021 â€“ 2022",
+    score: "97% â€” 3rd District Topper",
     location: "Jalgaon, Maharashtra",
     color: "from-emerald-500 to-teal-600",
   },
@@ -106,3 +106,4 @@ const EducationSection = () => {
 };
 
 export default EducationSection;
+

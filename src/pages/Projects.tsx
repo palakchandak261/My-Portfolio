@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { ExternalLink, Github, ArrowLeft, Star, Code2, Layers, Zap, Play } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
@@ -79,7 +79,31 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/palakchandak261/WealthMap",
     color: "from-emerald-500 to-teal-600",
-    icon: "💰",
+    icon: "ðŸ’°",
+  },
+  {
+    id: "skillgraph-ai",
+    title: "SkillGraph AI",
+    subtitle: "Indian Career Intelligence Platform",
+    year: "2026",
+    category: "AI / Full-Stack",
+    rating: 5,
+    status: "On GitHub",
+    statusColor: "bg-violet-400/20 text-violet-400 border-violet-400/30",
+    tech: ["React", "TypeScript", "FastAPI", "Python", "spaCy", "NetworkX", "SQLite", "scikit-learn"],
+    description:
+      "AI-powered career intelligence platform for Indian students — skill graph, gap analysis, demand forecasting, NLP skill extraction from resumes, and personalized learning roadmaps aligned to Indian job market data.",
+    points: [
+      "Interactive skill graph built with NetworkX — maps career paths, skill clusters, and lateral move opportunities",
+      "NLP skill extraction from resumes and job descriptions using spaCy with custom ML pipeline",
+      "Demand forecasting using time-series models to predict trending skills and declining roles",
+      "Gap analysis engine comparing user skills against target occupation requirements",
+      "India-specific job market data: Adzuna API, O*NET taxonomy, ESCO skill ontology",
+      "Personalized learning roadmap and AI-powered career recommendations",
+    ],
+    github: "https://github.com/palakchandak261/SkillGraph-AI",
+    color: "from-violet-500 to-indigo-600",
+    icon: "🧠",
   },
   {
     id: "onionsure",
@@ -100,7 +124,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/samarthdarak24-cpu/onion-spoilage",
     color: "from-amber-500 to-orange-600",
-    icon: "🧅",
+    icon: "ðŸ§…",
   },
   {
     id: "twinforge",
@@ -125,7 +149,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/sonali110806/TwinForge",
     imgSrc: "/projects/twinforge.png",
     color: "from-indigo-500 to-purple-600",
-    icon: "🤖",
+    icon: "ðŸ¤–",
   },
   {
     id: "pocket-court",
@@ -140,7 +164,7 @@ const allProjects: PortfolioProject[] = [
     description:
       "A full-stack mobile app empowering Indian citizens with legal awareness. Features 101 Indian laws across 12 categories, an AI legal assistant powered by Google Gemini 2.0 Flash, and an emergency SOS system.",
     points: [
-      "101 Indian laws across 12 categories — Traffic, Consumer Rights, Cyber Crime, Women Safety, Labour Rights and more",
+      "101 Indian laws across 12 categories â€” Traffic, Consumer Rights, Cyber Crime, Women Safety, Labour Rights and more",
       "AI Legal Assistant powered by Google Gemini 2.0 Flash with Hindi & English support",
       "Emergency SOS with tap-to-call for 6 helplines: Women (181), Cyber Crime (1930), Police (100)",
       "Full-text search with text highlighting, persistent search history, and popular suggestions",
@@ -150,7 +174,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/Pocket-Court-App",
     imgSrc: "/projects/pocket-court.png",
     color: "from-purple-500 to-pink-600",
-    icon: "⚖️",
+    icon: "âš–ï¸",
   },
   {
     id: "contradiction-ledger",
@@ -163,20 +187,20 @@ const allProjects: PortfolioProject[] = [
     statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
     tech: ["Python", "FastAPI", "HuggingFace", "DeBERTa", "MiniLM", "Docker", "SHA-256 Blockchain"],
     description:
-      "Upload any PDF, DOCX, or TXT — contracts, research, reports, transcripts. The Semantic Contradiction Ledger catalogs every internal conflict: numeric mismatches, broken logic, conflicting claims, and timelines that don't add up.",
+      "Upload any PDF, DOCX, or TXT â€” contracts, research, reports, transcripts. The Semantic Contradiction Ledger catalogs every internal conflict: numeric mismatches, broken logic, conflicting claims, and timelines that don't add up.",
     points: [
       "NLI-based contradiction detection using CrossEncoder nli-deberta-v3-base transformer model",
       "Semantic similarity scoring via SentenceTransformer all-MiniLM-L6-v2 (384-dim embeddings)",
       "Classifies 7 contradiction types: Negation, Numeric, Temporal, Semantic, Logical, Entity",
       "Word-level visual diff viewer showing exactly what changed (red = deleted, green = added)",
-      "Custom SHA-256 blockchain ledger — every analysis permanently recorded as an immutable block",
-      "Document version tracking — upload multiple versions, auto-compare against previous",
+      "Custom SHA-256 blockchain ledger â€” every analysis permanently recorded as an immutable block",
+      "Document version tracking â€” upload multiple versions, auto-compare against previous",
     ],
     github: "https://github.com/palakchandak261/Contradiction-Ledger",
     link: "https://palakchandak25-contradiction-ledger.hf.space",
     imgSrc: "/projects/contradiction-ledger.png",
     color: "from-red-500 to-orange-500",
-    icon: "🔗",
+    icon: "ðŸ”—",
   },
   {
     id: "foodie-hub",
@@ -193,8 +217,8 @@ const allProjects: PortfolioProject[] = [
     points: [
       "Browse restaurants with ratings, explore menus with category filter and live search",
       "Animated golden scratch cards revealing unique discount codes with 7-day expiry",
-      "Real-time order tracking with Leaflet.js + OpenStreetMap — rider animating toward you over 30 seconds",
-      "Reward points system: earn points = order total, accumulate 1000 → unlock ₹50 OFF",
+      "Real-time order tracking with Leaflet.js + OpenStreetMap â€” rider animating toward you over 30 seconds",
+      "Reward points system: earn points = order total, accumulate 1000 â†’ unlock â‚¹50 OFF",
       "Multiple payment options: COD, UPI (PhonePe/GPay/Paytm), QR Code scan & pay",
       "Admin panel for order management, bcrypt password hashing, session-based auth",
     ],
@@ -202,7 +226,7 @@ const allProjects: PortfolioProject[] = [
     link: "https://foodiehub-ib7u.onrender.com",
     imgSrc: "/projects/foodie-hub.png",
     color: "from-orange-400 to-red-500",
-    icon: "🍕",
+    icon: "ðŸ•",
   },
   {
     id: "tree-visualizer",
@@ -215,11 +239,11 @@ const allProjects: PortfolioProject[] = [
     statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
     tech: ["C++", "Node.js", "Express.js", "SVG", "Chart.js", "Web Speech API", "HTML/CSS/JS"],
     description:
-      "An interactive, voice-narrated visualizer for BST, AVL, Red-Black, B-Tree, and B+ Tree data structures — with all core logic implemented in C++, bridged to a Node.js backend via a custom JSON pipe architecture.",
+      "An interactive, voice-narrated visualizer for BST, AVL, Red-Black, B-Tree, and B+ Tree data structures â€” with all core logic implemented in C++, bridged to a Node.js backend via a custom JSON pipe architecture.",
     points: [
       "All tree logic (AVL, BST, Red-Black, B-Tree, B+ Tree) implemented in C++ for performance",
-      "Custom C++ ↔ Node.js bridge via child_process stdin/stdout JSON pipe — no node-gyp needed",
-      "Voice narration using Web Speech API — narrates every rotation, recoloring, split/merge",
+      "Custom C++ â†” Node.js bridge via child_process stdin/stdout JSON pipe â€” no node-gyp needed",
+      "Voice narration using Web Speech API â€” narrates every rotation, recoloring, split/merge",
       "Side-by-side comparison of BST vs AVL vs Red-Black with step-by-step replay",
       "Statistical comparison chart (height, rotations, recolorings) via Chart.js",
       "Quiz mode, preset scenarios, shareable URL, SVG export, keyboard shortcuts",
@@ -228,7 +252,7 @@ const allProjects: PortfolioProject[] = [
     link: "https://advanced-tree-rotation-visualizer-s.vercel.app",
     imgSrc: "/projects/tree-visualizer.png",
     color: "from-emerald-400 to-cyan-500",
-    icon: "🌳",
+    icon: "ðŸŒ³",
   },
   {
     id: "os-simulator",
@@ -241,19 +265,19 @@ const allProjects: PortfolioProject[] = [
     statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
     tech: ["React 18", "TypeScript", "Tailwind CSS", "Vite", "Custom Simulator Engine"],
     description:
-      "A browser-based OS simulator implementing the classical VIT OS Lab Multiprogramming System — covering Paging, Interrupt Handling, and CPU Scheduling across three academic phases with full visual dashboards.",
+      "A browser-based OS simulator implementing the classical VIT OS Lab Multiprogramming System â€” covering Paging, Interrupt Handling, and CPU Scheduling across three academic phases with full visual dashboards.",
     points: [
       "Phase 1: Basic single job execution with GD, PD, LR, SR, CR, BT, H instructions",
       "Phase 2: Demand paging, page table management, SI/PI/TI interrupt handling, page fault resolution",
       "Phase 3: Multiprogramming with FCFS scheduling, ready queue, context switching, PCB save/restore",
-      "Visual Gantt-style CPU timeline, physical memory frame view, virtual→physical page table",
+      "Visual Gantt-style CPU timeline, physical memory frame view, virtualâ†’physical page table",
       "Job Control Language (JCL) input format with live execution log and interrupt events",
-      "Pure TypeScript simulator engine — zero external dependencies for OS logic",
+      "Pure TypeScript simulator engine â€” zero external dependencies for OS logic",
     ],
     github: "https://github.com/palakchandak261/os-control-panel",
     imgSrc: "/projects/os-simulator.png",
     color: "from-blue-500 to-cyan-500",
-    icon: "🖥️",
+    icon: "ðŸ–¥ï¸",
   },
   {
     id: "smart-fridge",
@@ -273,12 +297,12 @@ const allProjects: PortfolioProject[] = [
       "Recipe suggestions for items expiring in 1 day, nutrition balance dashboard (7 food groups)",
       "Auto-generated shopping list for expired/expiring/low stock items with CSV export",
       "Kitchen stats: total units, waste rate %, items added/removed/expired across sessions",
-      "Dark/light mode, localStorage persistence, fully responsive — pure MVC, zero frameworks",
+      "Dark/light mode, localStorage persistence, fully responsive â€” pure MVC, zero frameworks",
     ],
     github: "https://github.com/palakchandak261/Smart-Fridge-System",
     imgSrc: "/projects/smart-fridge.png",
     color: "from-teal-400 to-green-500",
-    icon: "🥬",
+    icon: "ðŸ¥¬",
   },
   {
     id: "red-light-override",
@@ -305,7 +329,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/red-light-override",
     imgSrc: "/projects/red-light.png",
     color: "from-red-400 to-rose-500",
-    icon: "🚦",
+    icon: "ðŸš¦",
   },
   {
     id: "medisure",
@@ -318,7 +342,7 @@ const allProjects: PortfolioProject[] = [
     statusColor: "bg-blue-400/20 text-blue-400 border-blue-400/30",
     tech: ["React.js", "Node.js", "MongoDB", "AI/ML", "NLP"],
     description:
-      "An AI-powered healthcare assistant that helps users understand medical insurance policies, navigate claims, and get personalized health guidance — making healthcare more accessible and transparent.",
+      "An AI-powered healthcare assistant that helps users understand medical insurance policies, navigate claims, and get personalized health guidance â€” making healthcare more accessible and transparent.",
     points: [
       "AI-powered insurance policy analysis and claim guidance",
       "Personalized health recommendations based on user profile",
@@ -327,7 +351,7 @@ const allProjects: PortfolioProject[] = [
     ],
     imgSrc: "/projects/medisure.png",
     color: "from-sky-400 to-blue-600",
-    icon: "🏥",
+    icon: "ðŸ¥",
   },
 ];
 
@@ -368,7 +392,7 @@ const ProjectsPage = () => {
               Things I've <span className="text-gradient">Built</span>
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              From AI-powered systems and full-stack web apps to mobile applications and data structure visualizers — each project solves a real problem.
+              From AI-powered systems and full-stack web apps to mobile applications and data structure visualizers â€” each project solves a real problem.
             </p>
           </div>
 
@@ -476,7 +500,7 @@ const ProjectsPage = () => {
                   <ul className="space-y-1.5 mb-4">
                     {project.points.slice(0, 3).map((point, i) => (
                       <li key={i} className="text-xs text-muted-foreground flex gap-2">
-                        <span className="text-primary mt-0.5 flex-shrink-0">▹</span>
+                        <span className="text-primary mt-0.5 flex-shrink-0">â–¹</span>
                         <span className="line-clamp-1">{point}</span>
                       </li>
                     ))}

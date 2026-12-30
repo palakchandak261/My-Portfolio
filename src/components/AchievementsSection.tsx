@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Award, Code, Rocket, BookOpen, X, ImageIcon } from "lucide-react";
 
 interface Achievement {
@@ -31,9 +31,9 @@ const achievements: Achievement[] = [
   },
   {
     icon: Code,
-    title: "750+ DSA Problems",
-    desc: "Solved on LeetCode and various competitive coding platforms",
-    year: "2024–26",
+    title: "820+ DSA Problems",
+    desc: "Solved 820+ problems on LeetCode and competitive coding platforms",
+    year: "2024â€“26",
     tag: "Coding",
     tagColor: "bg-primary/15 text-primary border-primary/25",
     certificateImg: "/certificates/leetcode.png",
@@ -85,7 +85,7 @@ const AchievementsSection = () => {
             <div className="h-1 flex-1 max-w-xs bg-gradient-primary rounded-full mb-3 hidden sm:block" />
           </div>
           <p className="text-muted-foreground max-w-xl">
-            Milestones and accomplishments along the way — click any card to view the certificate
+            Milestones and accomplishments along the way â€” click any card to view the certificate
           </p>
         </div>
 
@@ -172,3 +172,4 @@ const AchievementsSection = () => {
 };
 
 export default AchievementsSection;
+

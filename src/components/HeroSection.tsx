@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+﻿import { useEffect, useRef, useState } from "react";
 import { Github, Linkedin, Mail, ChevronDown, Code2, Cpu, Download } from "lucide-react";
 
 const roles = [
@@ -109,12 +109,12 @@ const HeroSection = () => {
       <div className="absolute inset-0 dot-grid opacity-30 pointer-events-none" />
 
       <div className="relative z-10 w-full px-6 md:px-12 flex flex-col lg:flex-row items-center gap-12 lg:gap-16 pt-8 pb-16">
-        {/* Left — Text */}
+        {/* Left â€” Text */}
         <div className="flex-1 text-center lg:text-left">
           {/* Specific availability badge */}
           <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-green-400 mb-6 animate-fade-up border border-green-400/20">
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse flex-shrink-0" />
-            Open to SDE Internships · 2026
+            Open to SDE Internships Â· 2026
           </div>
 
           <h1 className="font-display text-5xl md:text-6xl xl:text-7xl font-bold mb-4 animate-fade-up animate-fade-up-delay-1 leading-tight">
@@ -128,7 +128,7 @@ const HeroSection = () => {
           </div>
 
           <p className="text-muted-foreground max-w-lg mb-8 animate-fade-up animate-fade-up-delay-3 mx-auto lg:mx-0 leading-relaxed">
-            Computer Engineering student at VIT Pune with CGPA 8.82. Building AI-powered systems,
+            Computer Engineering student at VIT Pune with CGPA 8.95. Building AI-powered systems,
             full-stack platforms, and mobile apps that solve real problems.
           </p>
 
@@ -139,7 +139,7 @@ const HeroSection = () => {
             >
               <Mail size={17} /> Get in Touch
             </a>
-            {/* ── RESUME DOWNLOAD BUTTON ── */}
+            {/* â”€â”€ RESUME DOWNLOAD BUTTON â”€â”€ */}
             <a
               href="/resume.pdf"
               download="Palak_Chandak_Resume.pdf"
@@ -168,8 +168,8 @@ const HeroSection = () => {
           {/* Stats row */}
           <div className="flex flex-wrap gap-8 mt-10 justify-center lg:justify-start animate-fade-up animate-fade-up-delay-4">
             {[
-              { value: "8.82", label: "CGPA" },
-              { value: "11+",  label: "Projects" },
+              { value: "8.95", label: "CGPA" },
+              { value: "12+",  label: "Projects" },
               { value: "750+", label: "DSA Solved" },
             ].map((s) => (
               <div key={s.label} className="text-center lg:text-left">
@@ -180,7 +180,7 @@ const HeroSection = () => {
           </div>
         </div>
 
-        {/* Right — Profile image */}
+        {/* Right â€” Profile image */}
         <div className="flex-shrink-0 animate-fade-up animate-fade-up-delay-2">
           <div className="relative w-64 h-64 md:w-80 md:h-80 xl:w-96 xl:h-96">
             <div className="absolute inset-0 rounded-full border border-primary/20 animate-spin-slow" />
@@ -203,7 +203,7 @@ const HeroSection = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent" />
             </div>
             <div className="absolute -top-2 -right-2 glass border border-primary/30 px-3 py-1.5 rounded-full text-xs font-bold text-primary shadow-lg animate-float">
-              CGPA 8.82 ✨
+              CGPA 8.95 ✨
             </div>
             <div
               className="absolute -bottom-2 -left-2 glass border border-accent/30 px-3 py-1.5 rounded-full text-xs font-bold text-accent shadow-lg animate-float"
@@ -227,3 +227,5 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
+
+

@@ -46,11 +46,12 @@ const featuredProjects = [
       "Supports what-if simulations, dependency graphs, and personalized recommendations",
     ],
     github: "https://github.com/palakchandak261/WealthMap",
+    imgSrc: "/projects/wealthmap.png",
     color: "from-emerald-500 to-teal-600",
     icon: "ðŸ’°",
     featured: true,
     rating: 5,
-    link: undefined as string | undefined,
+    link: "https://wealthmappalak.vercel.app",
   },
   {
     id: "skillgraph-ai",
@@ -66,11 +67,12 @@ const featuredProjects = [
       "Demand forecasting, gap analysis, and AI-powered career recommendations",
     ],
     github: "https://github.com/palakchandak261/SkillGraph-AI",
+    imgSrc: "/projects/skillgraph-ai.png",
     color: "from-violet-500 to-indigo-600",
     icon: "🧠",
     featured: true,
     rating: 5,
-    link: undefined as string | undefined,
+    link: "https://skillgraph-palak.vercel.app",
   },
   {
     id: "onionsure",
@@ -380,5 +382,6 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
 
 

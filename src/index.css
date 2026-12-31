@@ -333,3 +333,38 @@
   background: var(--gradient-primary);
   box-shadow: 0 4px 16px hsl(252 90% 68% / 0.3);
 }
+
+/* ── Scroll reveal (sections get .reveal-section added at runtime) ── */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s cubic-bezier(0.23, 1, 0.32, 1), transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: opacity, transform;
+}
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Keep anchored sections clear of the fixed mobile bar */
+section[id] { scroll-margin-top: 4.5rem; }
+
+/* ── Tech marquee ── */
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marqueeScroll 32s linear infinite;
+}
+.marquee-track:hover { animation-play-state: paused; }
+
+/* ── Accessibility: honor reduced-motion preferences ── */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section { opacity: 1; transform: none; transition: none; }
+  .marquee-track   { animation: none; }
+  .animate-float, .animate-float-slow, .animate-float-fast,
+  .animate-spin-slow, .animate-orbit, .animate-pulse-glow,
+  .animate-bounce, .btn-shimmer { animation: none; }
+  html { scroll-behavior: auto; }
+}

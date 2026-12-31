@@ -1,4 +1,4 @@
-﻿import { MapPin, GraduationCap, Code2, Trophy, Rocket, Sparkles, Users } from "lucide-react";
+import { MapPin, GraduationCap, Code2, Trophy, Rocket, Sparkles, Users } from "lucide-react";
 
 const stats = [
   { value: "8.95", label: "CGPA",        sub: "VIT Pune",          color: "from-violet-500 to-purple-600", glow: "hover:shadow-violet-500/20" },
@@ -8,11 +8,11 @@ const stats = [
 ];
 
 const highlights = [
-  { icon: GraduationCap, label: "B.Tech Computer Engineering", sub: "VIT Pune Â· 2024â€“Present",      color: "from-violet-500 to-purple-600" },
-  { icon: Code2,         label: "Full Stack Developer",        sub: "MERN Â· Flutter Â· Python",       color: "from-pink-500 to-rose-600"     },
+  { icon: GraduationCap, label: "B.Tech Computer Engineering", sub: "VIT Pune · 2024–Present",      color: "from-violet-500 to-purple-600" },
+  { icon: Code2,         label: "Full Stack Developer",        sub: "MERN · Flutter · Python",       color: "from-pink-500 to-rose-600"     },
   { icon: Trophy,        label: "Tesseract'26 Runner-Up",      sub: "Inter-college Hackathon",        color: "from-amber-500 to-orange-500"  },
   { icon: Trophy,        label: "ISIH 2026 Winner",             sub: "Hackathon Achievement",         color: "from-emerald-500 to-teal-600" },
-  { icon: Rocket,        label: "AI / ML Enthusiast",          sub: "NLP Â· Digital Twins Â· LLMs",    color: "from-cyan-500 to-blue-600"     },
+  { icon: Rocket,        label: "AI / ML Enthusiast",          sub: "NLP · Digital Twins · LLMs",    color: "from-cyan-500 to-blue-600"     },
 ];
 
 const positions = [
@@ -42,7 +42,7 @@ const AboutSection = () => {
         {/* Two-column layout */}
         <div className="flex flex-col lg:flex-row gap-10 items-start">
 
-          {/* LEFT â€” Photo + stat cards */}
+          {/* LEFT — Photo + stat cards */}
           <div className="flex-shrink-0 flex flex-col gap-5 w-full lg:w-auto">
             <div className="relative mx-auto lg:mx-0">
               <div className="w-64 h-[300px] md:w-72 md:h-[340px] rounded-2xl p-[2px] bg-gradient-primary shadow-lg animate-pulse-glow">
@@ -55,7 +55,7 @@ const AboutSection = () => {
                 </div>
               </div>
               <div className="absolute -bottom-3 -right-3 glass border border-primary/30 px-3 py-1.5 rounded-full text-xs font-bold text-primary shadow-lg animate-float">
-                Open to Work âœ¨
+                Open to Work ✨
               </div>
               <div
                 className="absolute -top-3 -left-3 glass border border-accent/30 px-3 py-1.5 rounded-full text-xs font-bold text-accent shadow-lg animate-float"
@@ -65,7 +65,7 @@ const AboutSection = () => {
               </div>
             </div>
 
-            {/* Stat cards 2Ã—2 */}
+            {/* Stat cards 2×2 */}
             <div className="grid grid-cols-2 gap-3 w-64 md:w-72 mx-auto lg:mx-0">
               {stats.map((s) => (
                 <div
@@ -82,7 +82,7 @@ const AboutSection = () => {
             </div>
           </div>
 
-          {/* RIGHT â€” Bio + highlights */}
+          {/* RIGHT — Bio + highlights */}
           <div className="flex-1 space-y-6">
             <div className="space-y-4">
               <p className="text-muted-foreground leading-relaxed text-[15px]">
@@ -96,7 +96,7 @@ const AboutSection = () => {
                 I specialize in{" "}
                 <span className="text-foreground font-medium">React, Node.js, Flutter, and Python</span>,
                 with a keen interest in AI/ML systems. I've built projects ranging from an AI-powered
-                legal awareness app to a voice-narrated data structure visualizer with a C++ backend â€”
+                legal awareness app to a voice-narrated data structure visualizer with a C++ backend —
                 each solving a real problem for real users.
               </p>
               <p className="text-muted-foreground leading-relaxed text-[15px]">
@@ -142,7 +142,7 @@ const AboutSection = () => {
                 }}
                 className="glass border border-border px-6 py-2.5 rounded-xl text-sm font-semibold hover:border-primary/50 transition-all duration-200 hover:-translate-y-0.5"
               >
-                View Projects â†’
+                View Projects →
               </a>
             </div>
 

@@ -1,12 +1,12 @@
-﻿import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Mail, Phone, MapPin, Github, Linkedin, Send, CheckCircle2 } from "lucide-react";
 
-// â”€â”€ Formspree form ID â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-// 1. Go to https://formspree.io â†’ sign up free â†’ New Form
+// ── Formspree form ID ──────────────────────────────────────────────────────────
+// 1. Go to https://formspree.io → sign up free → New Form
 // 2. Replace "YOUR_FORM_ID" below with your actual form ID (e.g. "xpwzabcd")
 // 3. Formspree free tier = 50 submissions/month, no backend needed
 const FORMSPREE_ID = "YOUR_FORM_ID";
-// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ──────────────────────────────────────────────────────────────────────────────
 
 const ContactSection = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -45,11 +45,14 @@ const ContactSection = () => {
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
     }
-
-    if (status === "sent") {
-      setTimeout(() => setStatus("idle"), 5000);
-    }
   };
+
+  // Auto-dismiss the success state so the form comes back
+  useEffect(() => {
+    if (status !== "sent") return;
+    const t = setTimeout(() => setStatus("idle"), 6000);
+    return () => clearTimeout(t);
+  }, [status]);
 
   return (
     <section id="contact" className="py-24 relative overflow-hidden">
@@ -72,7 +75,7 @@ const ContactSection = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-10">
-          {/* Left â€” contact info */}
+          {/* Left — contact info */}
           <div className="space-y-5">
             {[
               {
@@ -142,7 +145,7 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Right â€” contact form with Formspree */}
+          {/* Right — contact form with Formspree */}
           <div className="glass border border-border rounded-2xl p-6">
             <h3 className="font-display font-bold text-lg mb-1">Send a Message</h3>
             <p className="text-xs text-muted-foreground mb-5">
@@ -180,7 +183,7 @@ const ContactSection = () => {
                     required
                     value={form.name}
                     onChange={handleChange}
-                    placeholder="Palak Chandak"
+                    placeholder="Your name"
                     className="input-field"
                   />
                 </div>
@@ -229,7 +232,7 @@ const ContactSection = () => {
                   {status === "sending" ? (
                     <>
                       <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                      Sendingâ€¦
+                      Sending…
                     </>
                   ) : (
                     <>

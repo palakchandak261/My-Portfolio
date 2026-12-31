@@ -194,12 +194,23 @@ const Sidebar = ({ open, onClose }: SidebarProps) => {
           </ul>
         </nav>
 
-        {/* ── Bottom stat + Resume ── */}
+        {/* ── Bottom stats + Resume ── */}
         <div className="px-4 pb-6 space-y-3">
-          <div className="glass border border-border rounded-xl p-4 text-center">
-            <div className="font-display text-2xl font-bold stat-number">8.82</div>
-            <div className="text-xs text-muted-foreground mt-0.5">CGPA · VIT Pune</div>
+          <div className="grid grid-cols-3 gap-2">
+            {[
+              { value: "8.95", label: "CGPA" },
+              { value: "820+", label: "DSA Solved" },
+              { value: "12+", label: "Projects" },
+            ].map((s) => (
+              <div key={s.label} className="glass border border-border rounded-xl p-3 text-center">
+                <div className="font-display text-lg font-bold stat-number">{s.value}</div>
+                <div className="text-[10px] text-muted-foreground mt-0.5 leading-tight">{s.label}</div>
+              </div>
+            ))}
           </div>
+          <p className="text-center text-[10px] text-muted-foreground opacity-70">
+            CGPA · VIT Pune &nbsp;|&nbsp; LeetCode &amp; more
+          </p>
           {/* Resume download — prominent in sidebar */}
           <a
             href="/resume.pdf"

@@ -67,12 +67,13 @@ const alsoFamiliarWith = [
   { name: "SVG",            color: "from-sky-500 to-blue-500"      },
   { name: "MVC",            color: "from-indigo-500 to-violet-500" },
   { name: "SHA-256",        color: "from-slate-400 to-gray-500"    },
-  { name: "WebSocket",      color: "from-cyan-500 to-blue-500"     },
+  { name: "OpenCV",         color: "from-lime-500 to-green-500"    },
 ];
 
 const currentlyLearning = [
   { name: "DevOps", color: "from-amber-500 to-orange-500" },
-  { name: "Data Science concepts", color: "from-cyan-500 to-blue-500" },
+  { name: "Data Science", color: "from-cyan-500 to-blue-500" },
+  { name: "System Design", color: "from-violet-500 to-purple-500" },
 ];
 
 const SkillsSection = () => {

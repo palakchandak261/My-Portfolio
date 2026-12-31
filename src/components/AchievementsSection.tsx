@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Award, Code, Rocket, BookOpen, X, ImageIcon } from "lucide-react";
+import { Award, Code, Rocket, BookOpen, X, ImageIcon, Linkedin } from "lucide-react";
 
 interface Achievement {
   icon: typeof Code;
@@ -9,6 +9,7 @@ interface Achievement {
   tag: string;
   tagColor: string;
   certificateImg?: string;
+  postUrl?: string;
 }
 
 const achievements: Achievement[] = [
@@ -65,6 +66,24 @@ const achievements: Achievement[] = [
     tagColor: "bg-emerald-500/15 text-emerald-400 border-emerald-500/25",
     certificateImg: "/certificates/DSA.png",
   },
+  {
+    icon: Rocket,
+    title: "Codex'48 National-Level Hackathon",
+    desc: "Competed at Codex'48 — a national-level 48-hour hackathon spanning Agentic AI, Full-Stack Product Engineering, and Open Innovation tracks.",
+    year: "2026",
+    tag: "Hackathon",
+    tagColor: "bg-cyan-500/15 text-cyan-400 border-cyan-500/25",
+    postUrl: "https://www.linkedin.com/posts/palak-chandak-44b84733a_codex48-hackathon-nationallevelhackathon-activity-7533061262667313152--ePT",
+  },
+  {
+    icon: BookOpen,
+    title: "IEEE Research",
+    desc: "Sharing my ongoing IEEE research work — learning and growing through applied research alongside engineering and hackathon building.",
+    year: "2026",
+    tag: "Research",
+    tagColor: "bg-indigo-500/15 text-indigo-400 border-indigo-500/25",
+    postUrl: "https://www.linkedin.com/posts/palak-chandak-44b84733a_ieee-research-learningandgrowing-activity-7514666848307617793-ufhW",
+  },
 ];
 
 const AchievementsSection = () => {
@@ -112,8 +131,17 @@ const AchievementsSection = () => {
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 <div className="mt-4 flex items-center gap-1.5 text-xs text-primary/80 font-medium opacity-0 group-hover:opacity-100 transition-all duration-200 group-hover:translate-y-0 translate-y-1">
-                  <ImageIcon size={12} />
-                  View Certificate
+                  {item.certificateImg ? (
+                    <>
+                      <ImageIcon size={12} /> View Certificate
+                    </>
+                  ) : item.postUrl ? (
+                    <>
+                      <Linkedin size={12} /> View LinkedIn Post
+                    </>
+                  ) : (
+                    "Details"
+                  )}
                 </div>
               </div>
             </button>
@@ -159,9 +187,19 @@ const AchievementsSection = () => {
               ) : (
                 <div className="bg-secondary rounded-xl p-12 flex flex-col items-center justify-center text-muted-foreground">
                   <ImageIcon size={48} className="mb-3 opacity-40" />
-                  <p className="font-medium">Certificate Coming Soon</p>
-                  <p className="text-xs mt-1">Image will be added here</p>
+                  <p className="font-medium">No certificate image</p>
+                  <p className="text-xs mt-1">See the LinkedIn post for details</p>
                 </div>
+              )}
+              {selected.postUrl && (
+                <a
+                  href={selected.postUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 w-full inline-flex items-center justify-center gap-2 btn-shimmer text-white py-2.5 rounded-xl text-sm font-semibold"
+                >
+                  <Linkedin size={15} /> View LinkedIn Post
+                </a>
               )}
             </div>
           </div>

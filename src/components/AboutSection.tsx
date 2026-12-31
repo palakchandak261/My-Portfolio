@@ -4,7 +4,7 @@ const stats = [
   { value: "8.95", label: "CGPA",        sub: "VIT Pune",          color: "from-violet-500 to-purple-600", glow: "hover:shadow-violet-500/20" },
   { value: "12+",  label: "Projects",    sub: "Built & Deployed",  color: "from-pink-500 to-rose-600",     glow: "hover:shadow-pink-500/20"   },
   { value: "820+", label: "DSA Solved",  sub: "LeetCode & more",   color: "from-cyan-500 to-blue-600",     glow: "hover:shadow-cyan-500/20"   },
-  { value: "2+",   label: "Hackathons",  sub: "National level",    color: "from-amber-500 to-orange-500",  glow: "hover:shadow-amber-500/20"  },
+  { value: "5+",   label: "Hackathons",  sub: "National level",    color: "from-amber-500 to-orange-500",  glow: "hover:shadow-amber-500/20"  },
 ];
 
 const highlights = [
@@ -102,10 +102,11 @@ const AboutSection = () => {
               </p>
               <p className="text-muted-foreground leading-relaxed text-[15px]">
                 I've solved{" "}<span className="text-foreground font-semibold">820+ DSA problems</span>, competed in
-                national hackathons including ISRO's Bharatiya Antariksh Hackathon, and won{" "}
-                <span className="text-foreground font-semibold">ISIH 2026</span> and placed runner-up
-                at Tesseract'26. I'm currently learning DevOps and Data Science concepts while
-                exploring new AI research and opportunities to build things that matter.
+                national hackathons including ISRO's Bharatiya Antariksh Hackathon and Codex'48, won{" "}
+                <span className="text-foreground font-semibold">ISIH 2026</span>, placed runner-up
+                at Tesseract'26, and am exploring{" "}
+                <span className="text-foreground font-semibold">IEEE research</span> while learning DevOps and Data
+                Science. I'm currently looking for new AI research opportunities and chances to build things that matter.
               </p>
             </div>
 

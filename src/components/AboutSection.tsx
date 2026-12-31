@@ -22,21 +22,22 @@ const positions = [
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-16 relative overflow-hidden">
+    <section id="about" className="py-24 relative overflow-hidden">
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/6 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-accent/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute inset-0 hex-grid opacity-30 pointer-events-none" />
 
-      <div className="px-6 md:px-10 relative z-10 max-w-5xl">
+      <div className="container mx-auto px-4 relative z-10 max-w-6xl">
         {/* Section label + heading */}
-        <div className="mb-10">
-          <div className="inline-flex items-center gap-2 glass border border-primary/20 px-3 py-1.5 rounded-full text-xs font-semibold text-primary tracking-widest uppercase mb-4">
-            <Sparkles size={12} className="animate-pulse" />
-            Who I Am
+        <div className="mb-12">
+          <p className="inline-flex items-center gap-2 text-[10px] font-bold tracking-widest uppercase text-primary bg-primary/8 border border-primary/20 px-3 py-1.5 rounded-full mb-4">WHO I AM</p>
+          <div className="flex items-end gap-4 mb-4">
+            <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
+              About <span className="text-gradient">Me</span>
+            </h2>
+            <div className="h-1 flex-1 max-w-xs bg-gradient-primary rounded-full mb-3 hidden sm:block" />
           </div>
-          <h2 className="font-display text-4xl md:text-5xl font-bold leading-tight">
-            About <span className="text-gradient">Me</span>
-          </h2>
+          <p className="text-muted-foreground max-w-xl">Developer, problem solver, and hackathon enthusiast</p>
         </div>
 
         {/* Two-column layout */}

@@ -108,7 +108,7 @@ const HeroSection = () => {
       <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/6 rounded-full blur-[100px] pointer-events-none animate-float" />
       <div className="absolute inset-0 dot-grid opacity-30 pointer-events-none" />
 
-      <div className="relative z-10 w-full px-6 md:px-12 flex flex-col lg:flex-row items-center gap-12 lg:gap-16 pt-8 pb-16">
+      <div className="container mx-auto px-4 relative z-10 flex flex-col lg:flex-row items-center gap-12 lg:gap-16 pt-8 pb-16">
         {/* Left — Text */}
         <div className="flex-1 text-center lg:text-left">
           {/* Specific availability badge */}

@@ -1,18 +1,18 @@
 import { MapPin, GraduationCap, Code2, Trophy, Rocket, Sparkles, Users } from "lucide-react";
 
 const stats = [
-  { value: "8.95", label: "CGPA",        sub: "VIT Pune",          color: "from-violet-500 to-purple-600", glow: "hover:shadow-violet-500/20" },
-  { value: "12+",  label: "Projects",    sub: "Built & Deployed",  color: "from-pink-500 to-rose-600",     glow: "hover:shadow-pink-500/20"   },
-  { value: "820+", label: "DSA Solved",  sub: "LeetCode & more",   color: "from-cyan-500 to-blue-600",     glow: "hover:shadow-cyan-500/20"   },
-  { value: "5+",   label: "Hackathons",  sub: "National level",    color: "from-amber-500 to-orange-500",  glow: "hover:shadow-amber-500/20"  },
+  { value: "8.95", label: "CGPA",        sub: "VIT Pune",          color: "from-yellow-400 to-amber-500", glow: "hover:shadow-yellow-400/20" },
+  { value: "12+",  label: "Projects",    sub: "Built & Deployed",  color: "from-amber-300 to-yellow-500",     glow: "hover:shadow-yellow-400/20"   },
+  { value: "820+", label: "DSA Solved",  sub: "LeetCode & more",   color: "from-zinc-500 to-zinc-700",     glow: "hover:shadow-yellow-400/20"   },
+  { value: "5+",   label: "Hackathons",  sub: "National level",    color: "from-amber-500 to-orange-500",  glow: "hover:shadow-yellow-400/20"  },
 ];
 
 const highlights = [
-  { icon: GraduationCap, label: "B.Tech Computer Engineering", sub: "VIT Pune · 2024–Present",      color: "from-violet-500 to-purple-600" },
-  { icon: Code2,         label: "Full Stack Developer",        sub: "MERN · Flutter · Python",       color: "from-pink-500 to-rose-600"     },
+  { icon: GraduationCap, label: "B.Tech Computer Engineering", sub: "VIT Pune · 2024–Present",      color: "from-yellow-400 to-amber-500" },
+  { icon: Code2,         label: "Full Stack Developer",        sub: "MERN · Flutter · Python",       color: "from-amber-300 to-yellow-500"     },
   { icon: Trophy,        label: "Tesseract'26 Runner-Up",      sub: "Inter-college Hackathon",        color: "from-amber-500 to-orange-500"  },
-  { icon: Trophy,        label: "ISIH 2026 Winner",             sub: "Hackathon Achievement",         color: "from-emerald-500 to-teal-600" },
-  { icon: Rocket,        label: "AI / ML Enthusiast",          sub: "NLP · Digital Twins · LLMs",    color: "from-cyan-500 to-blue-600"     },
+  { icon: Trophy,        label: "ISIH 2026 Winner",             sub: "Hackathon Achievement",         color: "from-amber-500 to-orange-500" },
+  { icon: Rocket,        label: "AI / ML Enthusiast",          sub: "NLP · Digital Twins · LLMs",    color: "from-zinc-500 to-zinc-700"     },
 ];
 
 const positions = [
@@ -118,7 +118,7 @@ const AboutSection = () => {
                   className="group glass border border-border rounded-xl p-4 flex items-center gap-3 hover:border-primary/30 hover:-translate-y-1 transition-all duration-300 card-shadow"
                 >
                   <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${h.color} flex items-center justify-center flex-shrink-0 shadow-md group-hover:scale-110 transition-transform duration-300`}>
-                    <h.icon size={18} className="text-white" />
+                    <h.icon size={18} className="text-black" />
                   </div>
                   <div className="min-w-0">
                     <p className="text-sm font-semibold text-foreground leading-tight truncate">{h.label}</p>
@@ -132,7 +132,7 @@ const AboutSection = () => {
             <div className="flex flex-wrap gap-3 pt-2">
               <a
                 href="mailto:chandakpalak78@gmail.com"
-                className="btn-shimmer text-white px-6 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2 shadow-lg hover:-translate-y-0.5 transition-transform duration-200"
+                className="btn-shimmer text-black px-6 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2 shadow-lg hover:-translate-y-0.5 transition-transform duration-200"
               >
                 <Sparkles size={14} /> Get in Touch
               </a>

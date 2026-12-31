@@ -1,79 +1,79 @@
-﻿import { Code2, Layout, Server, Database, GitBranch, Wrench, Sparkles } from "lucide-react";
+import { Code2, Layout, Server, Database, GitBranch, Wrench, Sparkles } from "lucide-react";
 
 const skillCategories = [
   {
     icon: Code2,
     title: "Programming Languages",
-    gradient: "from-violet-500 to-purple-600",
-    glow: "hover:shadow-violet-500/20",
-    border: "hover:border-violet-500/40",
-    pillBg: "bg-violet-500/10 border-violet-500/20 text-violet-300 hover:bg-violet-500/20 hover:border-violet-400/40",
+    gradient: "from-yellow-400 to-amber-500",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["C++", "Python", "JavaScript", "Dart", "C"],
   },
   {
     icon: Layout,
     title: "Front-End Development",
-    gradient: "from-pink-500 to-rose-600",
-    glow: "hover:shadow-pink-500/20",
-    border: "hover:border-pink-500/40",
-    pillBg: "bg-pink-500/10 border-pink-500/20 text-pink-300 hover:bg-pink-500/20 hover:border-pink-400/40",
+    gradient: "from-amber-300 to-yellow-500",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["React.js", "Flutter", "HTML / CSS", "Tailwind CSS", "Bootstrap"],
   },
   {
     icon: Server,
     title: "Back-End Development",
-    gradient: "from-cyan-500 to-blue-600",
-    glow: "hover:shadow-cyan-500/20",
-    border: "hover:border-cyan-500/40",
-    pillBg: "bg-cyan-500/10 border-cyan-500/20 text-cyan-300 hover:bg-cyan-500/20 hover:border-cyan-400/40",
+    gradient: "from-zinc-500 to-zinc-700",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["Node.js", "Express.js", "FastAPI", "Flask", "REST APIs"],
   },
   {
     icon: Database,
     title: "Databases & Storage",
-    gradient: "from-emerald-500 to-teal-600",
-    glow: "hover:shadow-emerald-500/20",
-    border: "hover:border-emerald-500/40",
-    pillBg: "bg-emerald-500/10 border-emerald-500/20 text-emerald-300 hover:bg-emerald-500/20 hover:border-emerald-400/40",
+    gradient: "from-amber-500 to-orange-500",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["MongoDB", "MySQL", "PostgreSQL", "LocalStorage API"],
   },
   {
     icon: GitBranch,
     title: "Version Control & DevOps",
     gradient: "from-amber-500 to-orange-500",
-    glow: "hover:shadow-amber-500/20",
-    border: "hover:border-amber-500/40",
-    pillBg: "bg-amber-500/10 border-amber-500/20 text-amber-300 hover:bg-amber-500/20 hover:border-amber-400/40",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["Git", "GitHub","GitLab","Docker", "Prometheus", "WebSocket"],
   },
   {
     icon: Wrench,
     title: "Tools & Platforms",
-    gradient: "from-indigo-500 to-blue-600",
-    glow: "hover:shadow-indigo-500/20",
-    border: "hover:border-indigo-500/40",
-    pillBg: "bg-indigo-500/10 border-indigo-500/20 text-indigo-300 hover:bg-indigo-500/20 hover:border-indigo-400/40",
+    gradient: "from-yellow-500 to-amber-600",
+    glow: "hover:shadow-yellow-400/20",
+    border: "hover:border-yellow-400/40",
+    pillBg: "bg-yellow-400/10 border-yellow-400/25 text-yellow-200/90 hover:bg-yellow-400/20 hover:border-yellow-300/50",
     skills: ["VS Code", "Postman", "HuggingFace", "Gemini AI", "Arduino"],
   },
 ];
 
 const alsoFamiliarWith = [
-  { name: "EJS",            color: "from-orange-500 to-amber-500"  },
-  { name: "JWT",            color: "from-green-500 to-emerald-500" },
-  { name: "bcrypt",         color: "from-red-500 to-rose-500"      },
-  { name: "Leaflet.js",     color: "from-teal-500 to-cyan-500"     },
-  { name: "Chart.js",       color: "from-pink-500 to-fuchsia-500"  },
-  { name: "Web Speech API", color: "from-violet-500 to-purple-500" },
-  { name: "SVG",            color: "from-sky-500 to-blue-500"      },
-  { name: "MVC",            color: "from-indigo-500 to-violet-500" },
-  { name: "SHA-256",        color: "from-slate-400 to-gray-500"    },
-  { name: "OpenCV",         color: "from-lime-500 to-green-500"    },
+  { name: "EJS",            color: "from-amber-400 to-yellow-500"  },
+  { name: "JWT",            color: "from-amber-300 to-yellow-400" },
+  { name: "bcrypt",         color: "from-yellow-400 to-amber-600"      },
+  { name: "Leaflet.js",     color: "from-yellow-200 to-amber-400"  },
+  { name: "Chart.js",       color: "from-yellow-200 to-amber-300"  },
+  { name: "Web Speech API", color: "from-yellow-300 to-amber-400" },
+  { name: "SVG",            color: "from-yellow-200 to-amber-400"      },
+  { name: "MVC",            color: "from-yellow-300 to-amber-500" },
+  { name: "SHA-256",        color: "from-zinc-400 to-zinc-600"    },
+  { name: "OpenCV",         color: "from-yellow-300 to-amber-400"    },
 ];
 
 const currentlyLearning = [
   { name: "DevOps", color: "from-amber-500 to-orange-500" },
-  { name: "Data Science", color: "from-cyan-500 to-blue-500" },
-  { name: "System Design", color: "from-violet-500 to-purple-500" },
+  { name: "Data Science", color: "from-yellow-300 to-amber-400" },
+  { name: "System Design", color: "from-yellow-300 to-amber-400" },
 ];
 
 const SkillsSection = () => {
@@ -107,7 +107,7 @@ const SkillsSection = () => {
             >
               <div className="flex items-center gap-3 mb-5">
                 <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${cat.gradient} flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
-                  <cat.icon size={18} className="text-white" />
+                  <cat.icon size={18} className="text-black" />
                 </div>
                 <h3 className={`font-display font-bold text-sm bg-gradient-to-r ${cat.gradient} bg-clip-text text-transparent leading-tight`}>
                   {cat.title}
@@ -132,7 +132,7 @@ const SkillsSection = () => {
         <div className="glass border border-primary/20 rounded-2xl p-6 mb-6">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center shadow-lg">
-              <Sparkles size={18} className="text-white" />
+              <Sparkles size={18} className="text-black" />
             </div>
             <div>
               <h3 className="font-display font-bold text-sm text-foreground">Currently Learning</h3>
@@ -143,7 +143,7 @@ const SkillsSection = () => {
             {currentlyLearning.map((item) => (
               <span
                 key={item.name}
-                className={`rounded-full bg-gradient-to-r ${item.color} px-4 py-1.5 text-xs font-bold text-white shadow-lg tracking-wide`}
+                className={`rounded-full bg-gradient-to-r ${item.color} px-4 py-1.5 text-xs font-bold text-black shadow-lg tracking-wide`}
               >
                 {item.name}
               </span>
@@ -155,7 +155,7 @@ const SkillsSection = () => {
         <div className="glass border border-border rounded-2xl p-6">
           <div className="flex items-center gap-3 mb-5">
             <div className="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center shadow-lg">
-              <Code2 size={18} className="text-white" />
+              <Code2 size={18} className="text-black" />
             </div>
             <div>
               <h3 className="font-display font-bold text-sm text-foreground">Also Familiar With</h3>

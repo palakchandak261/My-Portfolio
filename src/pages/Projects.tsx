@@ -25,7 +25,7 @@ const ProjectImage = ({
       <div className="absolute top-0 left-0 right-0 h-7 bg-black/30 flex items-center px-3 gap-1.5">
         <div className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
         <div className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
-        <div className="w-2.5 h-2.5 rounded-full bg-green-400/80" />
+        <div className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
         <div className="flex-1 mx-3 h-3.5 bg-white/10 rounded-full" />
       </div>
       <div className="absolute top-10 left-4 right-4 space-y-2 opacity-30">
@@ -69,7 +69,7 @@ const allProjects: PortfolioProject[] = [
     category: "FinTech / Full-Stack",
     rating: 5,
     status: "On GitHub",
-    statusColor: "bg-cyan-400/20 text-cyan-400 border-cyan-400/30",
+    statusColor: "bg-amber-400/15 text-amber-300 border-amber-400/30",
     tech: ["React", "TypeScript", "Node.js", "Express", "MySQL", "Docker"],
     description:
       "A proactive finance platform for expense tracking, budgeting, spending forecasts, and financial risk analysis, with what-if simulations and personalized recommendations.",
@@ -81,7 +81,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/WealthMap",
     imgSrc: "/projects/wealthmap.png",
     link: "https://wealthmappalak.vercel.app",
-    color: "from-emerald-500 to-teal-600",
+    color: "from-amber-500 to-orange-500",
     icon: "💰",
   },
   {
@@ -92,7 +92,7 @@ const allProjects: PortfolioProject[] = [
     category: "AI / Full-Stack",
     rating: 5,
     status: "On GitHub",
-    statusColor: "bg-violet-400/20 text-violet-400 border-violet-400/30",
+    statusColor: "bg-zinc-300/15 text-zinc-200 border-zinc-300/30",
     tech: ["React", "TypeScript", "FastAPI", "Python", "spaCy", "NetworkX", "SQLite", "scikit-learn"],
     description:
       "AI-powered career intelligence platform for Indian students — skill graph, gap analysis, demand forecasting, NLP skill extraction from resumes, and personalized learning roadmaps aligned to Indian job market data.",
@@ -107,7 +107,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/SkillGraph-AI",
     imgSrc: "/projects/skillgraph-ai.png",
     link: "https://skillgraph-palak.vercel.app",
-    color: "from-violet-500 to-indigo-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🧠",
   },
   {
@@ -118,7 +118,7 @@ const allProjects: PortfolioProject[] = [
     category: "AI / IoT",
     rating: 5,
     status: "ISIH 2026 Winner",
-    statusColor: "bg-emerald-400/20 text-emerald-400 border-emerald-400/30",
+    statusColor: "bg-yellow-300/20 text-yellow-200 border-yellow-300/40",
     tech: ["React", "TypeScript", "Node.js", "Python", "OpenCV", "ESP32"],
     description:
       "A Smart India Hackathon solution for transparent onion procurement, combining computer vision, gas sensing, and environmental data to assess quality and detect early spoilage.",
@@ -128,7 +128,7 @@ const allProjects: PortfolioProject[] = [
       "Provides real-time dashboards and QR-verifiable quality certificates",
     ],
     github: "https://github.com/samarthdarak24-cpu/onion-spoilage",
-    color: "from-amber-500 to-orange-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🧅",
   },
   {
@@ -153,7 +153,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/sonali110806/TwinForge",
     imgSrc: "/projects/twinforge.png",
-    color: "from-indigo-500 to-purple-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🤖",
   },
   {
@@ -164,7 +164,7 @@ const allProjects: PortfolioProject[] = [
     category: "Mobile / AI",
     rating: 5,
     status: "Live",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["Flutter", "Node.js", "MongoDB Atlas", "Gemini AI", "JWT", "Express.js"],
     description:
       "A full-stack mobile app empowering Indian citizens with legal awareness. Features 101 Indian laws across 12 categories, an AI legal assistant powered by Google Gemini 2.0 Flash, and an emergency SOS system.",
@@ -178,7 +178,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/palakchandak261/Pocket-Court-App",
     imgSrc: "/projects/pocket-court.png",
-    color: "from-purple-500 to-pink-600",
+    color: "from-yellow-300 to-amber-400",
     icon: "⚖️",
   },
   {
@@ -189,7 +189,7 @@ const allProjects: PortfolioProject[] = [
     category: "AI / NLP",
     rating: 5,
     status: "Live on HuggingFace",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["Python", "FastAPI", "HuggingFace", "DeBERTa", "MiniLM", "Docker", "SHA-256 Blockchain"],
     description:
       "Upload any PDF, DOCX, or TXT — contracts, research, reports, transcripts. The Semantic Contradiction Ledger catalogs every internal conflict: numeric mismatches, broken logic, conflicting claims, and timelines that don't add up.",
@@ -204,7 +204,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/Contradiction-Ledger",
     link: "https://palakchandak25-contradiction-ledger.hf.space",
     imgSrc: "/projects/contradiction-ledger.png",
-    color: "from-red-500 to-orange-500",
+    color: "from-amber-400 to-yellow-600",
     icon: "🔗",
   },
   {
@@ -215,7 +215,7 @@ const allProjects: PortfolioProject[] = [
     category: "Full-Stack Web",
     rating: 4,
     status: "Live",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["Node.js", "Express.js", "MySQL", "EJS", "Bootstrap 5", "Leaflet.js", "Aiven Cloud"],
     description:
       "A complete food ordering web application with restaurant browsing, cart management, live order tracking on a real map, reward points system, and animated scratch-card gift coupons.",
@@ -230,7 +230,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/Foodie-Hub1",
     link: "https://foodiehub-ib7u.onrender.com",
     imgSrc: "/projects/foodie-hub.png",
-    color: "from-orange-400 to-red-500",
+    color: "from-yellow-400 to-amber-600",
     icon: "🍕",
   },
   {
@@ -241,7 +241,7 @@ const allProjects: PortfolioProject[] = [
     category: "DSA / Visualization",
     rating: 4,
     status: "Live",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["C++", "Node.js", "Express.js", "SVG", "Chart.js", "Web Speech API", "HTML/CSS/JS"],
     description:
       "An interactive, voice-narrated visualizer for BST, AVL, Red-Black, B-Tree, and B+ Tree data structures — with all core logic implemented in C++, bridged to a Node.js backend via a custom JSON pipe architecture.",
@@ -256,7 +256,7 @@ const allProjects: PortfolioProject[] = [
     github: "https://github.com/palakchandak261/Advanced-Tree-Rotation-Visualizer",
     link: "https://advanced-tree-rotation-visualizer-s.vercel.app",
     imgSrc: "/projects/tree-visualizer.png",
-    color: "from-emerald-400 to-cyan-500",
+    color: "from-yellow-200 to-amber-400",
     icon: "🌳",
   },
   {
@@ -267,7 +267,7 @@ const allProjects: PortfolioProject[] = [
     category: "Systems / Academic",
     rating: 4,
     status: "Live",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["React 18", "TypeScript", "Tailwind CSS", "Vite", "Custom Simulator Engine"],
     description:
       "A browser-based OS simulator implementing the classical VIT OS Lab Multiprogramming System — covering Paging, Interrupt Handling, and CPU Scheduling across three academic phases with full visual dashboards.",
@@ -281,7 +281,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/palakchandak261/os-control-panel",
     imgSrc: "/projects/os-simulator.png",
-    color: "from-blue-500 to-cyan-500",
+    color: "from-yellow-300 to-amber-500",
     icon: "🖥️",
   },
   {
@@ -292,7 +292,7 @@ const allProjects: PortfolioProject[] = [
     category: "Frontend / MVC",
     rating: 4,
     status: "Live",
-    statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
+    statusColor: "bg-yellow-400/20 text-yellow-300 border-yellow-400/30",
     tech: ["HTML5", "CSS3", "Vanilla JavaScript ES6+", "MVC Architecture", "LocalStorage API"],
     description:
       "A browser-based smart kitchen assistant built in vanilla JavaScript with strict MVC separation — a 3D animated fridge, accelerated expiry simulation, recipe rescue for items about to expire, and a nutrition balance dashboard.",
@@ -305,7 +305,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/palakchandak261/Smart-Fridge-System",
     imgSrc: "/projects/smart-fridge.png",
-    color: "from-teal-400 to-green-500",
+    color: "from-amber-300 to-yellow-500",
     icon: "🥬",
   },
   {
@@ -328,7 +328,7 @@ const allProjects: PortfolioProject[] = [
     ],
     github: "https://github.com/palakchandak261/red-light-override",
     imgSrc: "/projects/red-light.png",
-    color: "from-red-400 to-rose-500",
+    color: "from-yellow-400 to-amber-700",
     icon: "🚦",
   },
   {
@@ -339,7 +339,7 @@ const allProjects: PortfolioProject[] = [
     category: "AI / Healthcare",
     rating: 4,
     status: "Live",
-    statusColor: "bg-blue-400/20 text-blue-400 border-blue-400/30",
+    statusColor: "bg-yellow-200/15 text-yellow-100 border-yellow-200/40",
     tech: ["React.js", "Node.js", "MongoDB", "Express.js", "AI/ML", "NLP"],
     description:
       "An AI-powered healthcare companion that decodes insurance policies, walks users through claims, and answers plain-language coverage questions — making insurance jargon, exclusions, and claim timelines genuinely understandable for ordinary users.",
@@ -350,7 +350,7 @@ const allProjects: PortfolioProject[] = [
       "Personalized health guidance derived from the user's profile data",
     ],
     imgSrc: "/projects/medisure.png",
-    color: "from-sky-400 to-blue-600",
+    color: "from-yellow-200 to-amber-500",
     icon: "🏥",
   },
 ];
@@ -467,7 +467,7 @@ const ProjectsPage = () => {
                     )}
                     {project.link && (
                       <a href={project.link} target="_blank" rel="noopener noreferrer"
-                        className="flex items-center gap-2 bg-primary text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-primary/90 transition-colors">
+                        className="flex items-center gap-2 bg-primary text-black text-xs font-medium px-4 py-2 rounded-full hover:bg-primary/90 transition-colors">
                         <Play size={11} className="fill-white" /> Live Demo
                       </a>
                     )}

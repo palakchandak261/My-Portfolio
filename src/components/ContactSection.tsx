@@ -83,21 +83,21 @@ const ContactSection = () => {
                 label: "Email",
                 value: "chandakpalak78@gmail.com",
                 href: "mailto:chandakpalak78@gmail.com",
-                gradient: "from-indigo-500 to-purple-600",
+                gradient: "from-yellow-400 to-amber-500",
               },
               {
                 icon: Phone,
                 label: "Phone",
                 value: "+91 9156942778",
                 href: "tel:9156942778",
-                gradient: "from-pink-500 to-rose-600",
+                gradient: "from-amber-300 to-yellow-500",
               },
               {
                 icon: MapPin,
                 label: "Location",
                 value: "Pune, Maharashtra, India",
                 href: undefined,
-                gradient: "from-cyan-500 to-blue-600",
+                gradient: "from-zinc-500 to-zinc-700",
               },
             ].map((item) => {
               const Wrapper = item.href ? "a" : "div";
@@ -108,7 +108,7 @@ const ContactSection = () => {
                   className="group glass border border-border rounded-2xl p-5 flex items-center gap-4 hover:border-primary/35 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl card-shadow"
                 >
                   <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${item.gradient} flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
-                    <item.icon size={20} className="text-white" />
+                    <item.icon size={20} className="text-black" />
                   </div>
                   <div>
                     <p className="text-xs text-muted-foreground mb-0.5">{item.label}</p>
@@ -154,8 +154,8 @@ const ContactSection = () => {
 
             {status === "sent" ? (
               <div className="flex flex-col items-center justify-center py-12 gap-4">
-                <div className="w-16 h-16 rounded-full bg-green-500/15 border border-green-500/30 flex items-center justify-center">
-                  <CheckCircle2 size={32} className="text-green-400" />
+                <div className="w-16 h-16 rounded-full bg-yellow-400/10 border border-yellow-400/30 flex items-center justify-center">
+                  <CheckCircle2 size={32} className="text-yellow-300" />
                 </div>
                 <div className="text-center">
                   <p className="font-display font-bold text-lg text-foreground">Message Sent!</p>
@@ -227,7 +227,7 @@ const ContactSection = () => {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="w-full btn-shimmer text-white py-3.5 rounded-xl font-semibold flex items-center justify-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                  className="w-full btn-shimmer text-black py-3.5 rounded-xl font-semibold flex items-center justify-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200 disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                 >
                   {status === "sending" ? (
                     <>

@@ -120,8 +120,8 @@ const Sidebar = ({ open, onClose }: SidebarProps) => {
               </div>
             </div>
             {/* Available badge */}
-            <div className="absolute -bottom-2 -right-2 flex items-center gap-1 bg-card border border-border rounded-full px-2 py-0.5 text-xs font-medium text-green-400 shadow">
-              <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
+            <div className="absolute -bottom-2 -right-2 flex items-center gap-1 bg-card border border-border rounded-full px-2 py-0.5 text-xs font-medium text-yellow-300 shadow">
+              <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse" />
               Open
             </div>
           </div>
@@ -215,7 +215,7 @@ const Sidebar = ({ open, onClose }: SidebarProps) => {
           <a
             href="/resume.pdf"
             download="Palak_Chandak_Resume.pdf"
-            className="w-full btn-shimmer text-white py-2.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 shadow-lg hover:-translate-y-0.5 transition-transform duration-200"
+            className="w-full btn-shimmer text-black py-2.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 shadow-lg hover:-translate-y-0.5 transition-transform duration-200"
           >
             <Download size={15} /> Download Resume
           </a>

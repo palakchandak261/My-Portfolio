@@ -14,7 +14,7 @@ const ProjectImage = ({
       <div className="absolute top-0 left-0 right-0 h-7 bg-black/30 flex items-center px-3 gap-1.5">
         <div className="w-2.5 h-2.5 rounded-full bg-red-400/80" />
         <div className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
-        <div className="w-2.5 h-2.5 rounded-full bg-green-400/80" />
+        <div className="w-2.5 h-2.5 rounded-full bg-yellow-400/80" />
         <div className="flex-1 mx-3 h-3.5 bg-white/10 rounded-full" />
       </div>
       <div className="absolute top-10 left-4 right-4 space-y-2 opacity-30">
@@ -47,7 +47,7 @@ const projects = [
     github: "https://github.com/palakchandak261/WealthMap",
     link: "https://wealthmappalak.vercel.app",
     imgSrc: "/projects/wealthmap.png",
-    color: "from-emerald-500 to-teal-600",
+    color: "from-amber-500 to-orange-500",
     icon: "💰",
     featured: true,
     rating: 5,
@@ -68,7 +68,7 @@ const projects = [
     github: "https://github.com/palakchandak261/SkillGraph-AI",
     link: "https://skillgraph-palak.vercel.app",
     imgSrc: "/projects/skillgraph-ai.png",
-    color: "from-violet-500 to-indigo-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🧠",
     featured: true,
     rating: 5,
@@ -88,7 +88,7 @@ const projects = [
     ],
     github: "https://github.com/samarthdarak24-cpu/onion-spoilage",
     imgSrc: undefined as string | undefined,
-    color: "from-amber-500 to-orange-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🧅",
     featured: true,
     rating: 5,
@@ -108,7 +108,7 @@ const projects = [
     ],
     github: "https://github.com/sonali110806/TwinForge",
     imgSrc: "/projects/twinforge.png",
-    color: "from-indigo-500 to-purple-600",
+    color: "from-yellow-400 to-amber-500",
     icon: "🤖",
     featured: true,
     rating: 5,
@@ -128,7 +128,7 @@ const projects = [
     ],
     github: "https://github.com/palakchandak261/Pocket-Court-App",
     imgSrc: "/projects/pocket-court.png",
-    color: "from-purple-500 to-pink-600",
+    color: "from-yellow-300 to-amber-400",
     icon: "⚖️",
     featured: false,
     rating: 5,
@@ -149,7 +149,7 @@ const projects = [
     github: "https://github.com/palakchandak261/Contradiction-Ledger",
     link: "https://palakchandak25-contradiction-ledger.hf.space",
     imgSrc: "/projects/contradiction-ledger.png",
-    color: "from-red-500 to-orange-500",
+    color: "from-amber-400 to-yellow-600",
     icon: "🔗",
     featured: false,
     rating: 5,
@@ -170,7 +170,7 @@ const projects = [
     github: "https://github.com/palakchandak261/Foodie-Hub1",
     link: "https://foodiehub-ib7u.onrender.com",
     imgSrc: "/projects/foodie-hub.png",
-    color: "from-orange-400 to-red-500",
+    color: "from-yellow-400 to-amber-600",
     icon: "🍕",
     featured: false,
     rating: 4,
@@ -191,7 +191,7 @@ const projects = [
     github: "https://github.com/palakchandak261/Advanced-Tree-Rotation-Visualizer",
     link: "https://advanced-tree-rotation-visualizer-s.vercel.app",
     imgSrc: "/projects/tree-visualizer.png",
-    color: "from-emerald-400 to-cyan-500",
+    color: "from-yellow-200 to-amber-400",
     icon: "🌳",
     featured: false,
     rating: 4,
@@ -211,7 +211,7 @@ const projects = [
     ],
     github: "https://github.com/palakchandak261/os-control-panel",
     imgSrc: "/projects/os-simulator.png",
-    color: "from-blue-500 to-cyan-500",
+    color: "from-yellow-300 to-amber-500",
     icon: "🖥️",
     featured: false,
     rating: 4,
@@ -231,7 +231,7 @@ const projects = [
     ],
     github: "https://github.com/palakchandak261/Smart-Fridge-System",
     imgSrc: "/projects/smart-fridge.png",
-    color: "from-teal-400 to-green-500",
+    color: "from-amber-300 to-yellow-500",
     icon: "🥬",
     featured: false,
     rating: 4,
@@ -251,7 +251,7 @@ const projects = [
     ],
     github: "https://github.com/palakchandak261/red-light-override",
     imgSrc: "/projects/red-light.png",
-    color: "from-red-400 to-rose-500",
+    color: "from-yellow-400 to-amber-700",
     icon: "🚦",
     featured: false,
     rating: 4,
@@ -270,7 +270,7 @@ const projects = [
       "Document parsing for policy PDFs with personalized health guidance from user profile data",
     ],
     imgSrc: "/projects/medisure.png",
-    color: "from-sky-400 to-blue-600",
+    color: "from-yellow-200 to-amber-500",
     icon: "🏥",
     featured: false,
     rating: 4,
@@ -327,7 +327,7 @@ const ProjectsSection = () => (
                 )}
                 {project.link && (
                   <a href={project.link} target="_blank" rel="noopener noreferrer"
-                    className="flex items-center gap-2 bg-primary text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-primary/90 transition-colors">
+                    className="flex items-center gap-2 bg-primary text-black text-xs font-medium px-4 py-2 rounded-full hover:bg-primary/90 transition-colors">
                     <Play size={11} className="fill-white" /> Live Demo
                   </a>
                 )}
@@ -335,7 +335,7 @@ const ProjectsSection = () => (
 
               {/* Badges */}
               {project.featured && (
-                <div className="absolute top-3 left-3 z-10 flex items-center gap-1 bg-gradient-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg tracking-wide uppercase">
+                <div className="absolute top-3 left-3 z-10 flex items-center gap-1 bg-gradient-primary text-black text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg tracking-wide uppercase">
                   <Star size={10} className="fill-white" /> Featured
                 </div>
               )}
@@ -387,7 +387,7 @@ const ProjectsSection = () => (
                   )}
                   {project.link ? (
                     <a href={project.link} target="_blank" rel="noopener noreferrer"
-                      className="flex-1 inline-flex items-center justify-center gap-1.5 bg-gradient-primary rounded-lg px-3 py-2 text-xs font-semibold text-white shadow-md hover:shadow-primary/30 transition-all">
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 bg-gradient-primary rounded-lg px-3 py-2 text-xs font-semibold text-black shadow-md hover:shadow-primary/30 transition-all">
                       <ExternalLink size={12} /> Live Demo
                     </a>
                   ) : (
@@ -406,7 +406,7 @@ const ProjectsSection = () => (
       <div className="text-center">
         <Link
           to="/projects"
-          className="inline-flex items-center gap-2.5 btn-shimmer text-white px-9 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
+          className="inline-flex items-center gap-2.5 btn-shimmer text-black px-9 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
         >
           Explore Project Archive <ArrowRight size={18} />
         </Link>

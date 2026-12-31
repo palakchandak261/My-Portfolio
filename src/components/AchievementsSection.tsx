@@ -19,7 +19,7 @@ const achievements: Achievement[] = [
     desc: "Winner at ISIH 2026 for an AI- and IoT-enabled onion quality assessment solution",
     year: "2026",
     tag: "Hackathon Winner",
-    tagColor: "bg-emerald-500/15 text-emerald-400 border-emerald-500/25",
+    tagColor: "bg-yellow-300/20 text-yellow-200 border-yellow-300/40",
   },
   {
     icon: Award,
@@ -27,7 +27,7 @@ const achievements: Achievement[] = [
     desc: "Runner Up in Tesseract'26 Inter-college hackathon by VIT Pune",
     year: "2026",
     tag: "Hackathon",
-    tagColor: "bg-yellow-500/15 text-yellow-400 border-yellow-500/25",
+    tagColor: "bg-amber-400/15 text-amber-300 border-amber-400/30",
     certificateImg: "/certificates/tesseract.jpeg",
   },
   {
@@ -45,7 +45,7 @@ const achievements: Achievement[] = [
     desc: "Participated in Bharatiya Antariksh Hackathon by ISRO",
     year: "2024",
     tag: "Hackathon",
-    tagColor: "bg-cyan-500/15 text-cyan-400 border-cyan-500/25",
+    tagColor: "bg-zinc-400/15 text-zinc-300 border-zinc-400/30",
     certificateImg: "/certificates/Isro.png",
   },
   {
@@ -54,7 +54,7 @@ const achievements: Achievement[] = [
     desc: "Participated in PICT TechFiesta inter-college hackathon",
     year: "2026",
     tag: "Hackathon",
-    tagColor: "bg-pink-500/15 text-pink-400 border-pink-500/25",
+    tagColor: "bg-amber-200/15 text-amber-200 border-amber-200/30",
     certificateImg: "/certificates/PICT.png",
   },
   {
@@ -63,7 +63,7 @@ const achievements: Achievement[] = [
     desc: "Completed comprehensive DSA course by Apna College",
     year: "2024",
     tag: "Certificate",
-    tagColor: "bg-emerald-500/15 text-emerald-400 border-emerald-500/25",
+    tagColor: "bg-yellow-300/20 text-yellow-200 border-yellow-300/40",
     certificateImg: "/certificates/DSA.png",
   },
   {
@@ -72,7 +72,7 @@ const achievements: Achievement[] = [
     desc: "Competed at Codex'48 — a national-level 48-hour hackathon spanning Agentic AI, Full-Stack Product Engineering, and Open Innovation tracks.",
     year: "2026",
     tag: "Hackathon",
-    tagColor: "bg-cyan-500/15 text-cyan-400 border-cyan-500/25",
+    tagColor: "bg-zinc-400/15 text-zinc-300 border-zinc-400/30",
     postUrl: "https://www.linkedin.com/posts/palak-chandak-44b84733a_codex48-hackathon-nationallevelhackathon-activity-7533061262667313152--ePT",
   },
   {
@@ -81,7 +81,7 @@ const achievements: Achievement[] = [
     desc: "Sharing my ongoing IEEE research work — learning and growing through applied research alongside engineering and hackathon building.",
     year: "2026",
     tag: "Research",
-    tagColor: "bg-indigo-500/15 text-indigo-400 border-indigo-500/25",
+    tagColor: "bg-zinc-300/15 text-zinc-200 border-zinc-300/30",
     postUrl: "https://www.linkedin.com/posts/palak-chandak-44b84733a_ieee-research-learningandgrowing-activity-7514666848307617793-ufhW",
   },
 ];
@@ -119,7 +119,7 @@ const AchievementsSection = () => {
               <div className="relative z-10">
                 <div className="flex items-start justify-between mb-4">
                   <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
-                    <item.icon size={22} className="text-white" />
+                    <item.icon size={22} className="text-black" />
                   </div>
                   <span className={`text-xs font-medium px-2.5 py-1 rounded-full border ${item.tagColor}`}>
                     {item.tag}
@@ -162,7 +162,7 @@ const AchievementsSection = () => {
             <div className="flex items-center justify-between p-5 border-b border-border">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-gradient-primary rounded-xl flex items-center justify-center">
-                  <selected.icon size={18} className="text-white" />
+                  <selected.icon size={18} className="text-black" />
                 </div>
                 <div>
                   <h3 className="font-display font-bold text-sm">{selected.title}</h3>
@@ -196,7 +196,7 @@ const AchievementsSection = () => {
                   href={selected.postUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 w-full inline-flex items-center justify-center gap-2 btn-shimmer text-white py-2.5 rounded-xl text-sm font-semibold"
+                  className="mt-4 w-full inline-flex items-center justify-center gap-2 btn-shimmer text-black py-2.5 rounded-xl text-sm font-semibold"
                 >
                   <Linkedin size={15} /> View LinkedIn Post
                 </a>

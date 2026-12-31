@@ -1,4 +1,4 @@
-import { useLocation } from "react-router-dom";
+﻿import { useLocation } from "react-router-dom";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Layers } from "lucide-react";
 
@@ -17,7 +17,7 @@ const Navbar = () => {
         </Link>
         <div className="flex items-center gap-2">
           <div className="w-7 h-7 rounded-lg bg-gradient-primary flex items-center justify-center shadow-lg">
-            <Layers size={14} className="text-black" />
+            <Layers size={14} className="text-white" />
           </div>
           <span className="font-display text-base font-bold text-gradient">Palak Chandak</span>
         </div>

@@ -35,7 +35,7 @@ const Footer = () => (
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             aria-label="Scroll to top"
-            className="w-9 h-9 bg-gradient-primary rounded-xl flex items-center justify-center text-black shadow-lg hover:-translate-y-1 transition-transform duration-200 ml-1"
+            className="w-9 h-9 bg-gradient-primary rounded-xl flex items-center justify-center text-white shadow-lg hover:-translate-y-1 transition-transform duration-200 ml-1"
           >
             <ArrowUp size={15} />
           </button>

@@ -10,8 +10,8 @@ const journey = [
     score: "97% · 3rd District Rank",
     location: "Jalgaon, Maharashtra",
     note: "Journey begins — first milestone, finishing 3rd in the district.",
-    color: "from-amber-500 to-orange-500",
-    glow: "hover:shadow-yellow-400/20",
+    color: "from-emerald-500 to-teal-600",
+    glow: "hover:shadow-emerald-500/20",
     current: false,
   },
   {
@@ -22,8 +22,8 @@ const journey = [
     score: "83.33%",
     location: "Jalgaon, Maharashtra",
     note: "Core science foundation in Physics, Chemistry and Mathematics.",
-    color: "from-amber-300 to-yellow-500",
-    glow: "hover:shadow-yellow-400/20",
+    color: "from-pink-500 to-rose-600",
+    glow: "hover:shadow-pink-500/20",
     current: false,
   },
   {
@@ -35,7 +35,7 @@ const journey = [
     location: "India",
     note: "First national-level checkpoint on the road.",
     color: "from-amber-500 to-orange-500",
-    glow: "hover:shadow-yellow-400/20",
+    glow: "hover:shadow-amber-500/20",
     current: false,
   },
   {
@@ -46,8 +46,8 @@ const journey = [
     score: "98.6 Percentile",
     location: "Maharashtra",
     note: "The turn that led to Computer Engineering at VIT Pune.",
-    color: "from-zinc-500 to-zinc-700",
-    glow: "hover:shadow-yellow-400/20",
+    color: "from-cyan-500 to-blue-600",
+    glow: "hover:shadow-cyan-500/20",
     current: false,
   },
   {
@@ -58,8 +58,8 @@ const journey = [
     score: "CGPA: 8.95",
     location: "Pune, Maharashtra",
     note: "Current station — building AI systems, full-stack platforms and mobile apps.",
-    color: "from-yellow-400 to-amber-500",
-    glow: "hover:shadow-yellow-400/20",
+    color: "from-indigo-500 to-purple-600",
+    glow: "hover:shadow-indigo-500/25",
     current: true,
   },
 ];
@@ -156,19 +156,19 @@ const EducationSection = () => {
                   <stop offset="100%" stopColor="hsl(222 20% 10%)" />
                 </linearGradient>
                 <radialGradient id="travelerGlow">
-                  <stop offset="0%" stopColor="hsl(52 100% 72%)" />
-                  <stop offset="100%" stopColor="hsl(45 93% 55%)" />
+                  <stop offset="0%" stopColor="hsl(316 82% 80%)" />
+                  <stop offset="100%" stopColor="hsl(252 90% 68%)" />
                 </radialGradient>
               </defs>
 
               {/* Road edge + asphalt + animated dashed center line */}
-              <path d={road.d} fill="none" stroke="hsl(240 4% 24%)" strokeWidth={21} strokeLinecap="round" />
+              <path d={road.d} fill="none" stroke="hsl(222 16% 24%)" strokeWidth={21} strokeLinecap="round" />
               <path d={road.d} fill="none" stroke="url(#asphalt)" strokeWidth={17} strokeLinecap="round" />
               <path
                 className="road-dash"
                 d={road.d}
                 fill="none"
-                stroke="hsl(48 98% 78% / 0.55)"
+                stroke="hsl(252 90% 82% / 0.55)"
                 strokeWidth={2.5}
                 strokeDasharray="12 16"
                 strokeLinecap="round"
@@ -176,7 +176,7 @@ const EducationSection = () => {
 
               {/* Traveler gliding along the curve */}
               {!reducedMotion && (
-                <circle r={6} fill="url(#travelerGlow)" style={{ filter: "drop-shadow(0 0 8px hsl(45 93% 55% / 0.8))" }}>
+                <circle r={6} fill="url(#travelerGlow)" style={{ filter: "drop-shadow(0 0 8px hsl(252 90% 68% / 0.8))" }}>
                   <animateMotion key={road.d} dur="9s" repeatCount="indefinite" path={road.d} />
                 </circle>
               )}
@@ -202,7 +202,7 @@ const EducationSection = () => {
                     <div className="relative">
                       {stop.current && <div className="station-ring absolute inset-0 rounded-2xl" aria-hidden="true" />}
                       <div className={`relative w-11 h-11 rounded-xl bg-gradient-to-br ${stop.color} flex items-center justify-center shadow-lg z-10`}>
-                        <stop.icon size={19} className="text-black" />
+                        <stop.icon size={19} className="text-white" />
                       </div>
                     </div>
                   </div>
@@ -215,12 +215,12 @@ const EducationSection = () => {
                       <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
 
                       <div className="flex items-center gap-2 mb-2 relative z-10 flex-wrap">
-                        <span className={`inline-flex items-center gap-1.5 text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full text-black bg-gradient-to-r ${stop.color} shadow-md`}>
+                        <span className={`inline-flex items-center gap-1.5 text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full text-white bg-gradient-to-r ${stop.color} shadow-md`}>
                           {stop.period}
                         </span>
                         {stop.current && (
-                          <span className="text-[10px] font-bold tracking-widest uppercase text-yellow-300 border border-yellow-400/30 bg-yellow-400/10 px-2 py-1 rounded-full flex items-center gap-1.5">
-                            <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse" /> You are here
+                          <span className="text-[10px] font-bold tracking-widest uppercase text-green-400 border border-green-400/30 bg-green-400/10 px-2 py-1 rounded-full flex items-center gap-1.5">
+                            <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" /> You are here
                           </span>
                         )}
                       </div>
@@ -235,7 +235,7 @@ const EducationSection = () => {
                       <p className="text-xs text-muted-foreground mt-2 leading-relaxed relative z-10">{stop.note}</p>
 
                       <div className="mt-2.5 relative z-10">
-                        <span className={`inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-gradient-to-r ${stop.color} text-black shadow-lg tracking-wide`}>
+                        <span className={`inline-block text-xs font-bold px-3 py-1.5 rounded-full bg-gradient-to-r ${stop.color} text-white shadow-lg tracking-wide`}>
                           {stop.score}
                         </span>
                       </div>

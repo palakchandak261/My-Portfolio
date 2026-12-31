@@ -73,7 +73,7 @@ const HeroSection = () => {
         if (p.y > canvas.height) p.y = 0;
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = `hsla(45, 93%, 55%, ${p.alpha})`;
+        ctx.fillStyle = `hsla(252, 87%, 67%, ${p.alpha})`;
         ctx.fill();
       });
       for (let i = 0; i < particles.length; i++) {
@@ -85,7 +85,7 @@ const HeroSection = () => {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `hsla(45, 93%, 55%, ${0.08 * (1 - dist / 100)})`;
+            ctx.strokeStyle = `hsla(252, 87%, 67%, ${0.08 * (1 - dist / 100)})`;
             ctx.lineWidth = 0.5;
             ctx.stroke();
           }
@@ -112,8 +112,8 @@ const HeroSection = () => {
         {/* Left — Text */}
         <div className="flex-1 text-center lg:text-left">
           {/* Specific availability badge */}
-          <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-yellow-300 mb-6 animate-fade-up border border-yellow-400/30">
-            <span className="w-2 h-2 rounded-full bg-yellow-400 animate-pulse flex-shrink-0" />
+          <div className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full text-sm text-green-400 mb-6 animate-fade-up border border-green-400/20">
+            <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse flex-shrink-0" />
             Open to SDE Internships · 2026
           </div>
 
@@ -135,7 +135,7 @@ const HeroSection = () => {
           <div className="flex flex-wrap gap-3 justify-center lg:justify-start animate-fade-up animate-fade-up-delay-4">
             <a
               href="mailto:chandakpalak78@gmail.com"
-              className="btn-shimmer text-black px-6 py-3 rounded-xl font-semibold flex items-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
+              className="btn-shimmer text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
             >
               <Mail size={17} /> Get in Touch
             </a>
@@ -143,7 +143,7 @@ const HeroSection = () => {
             <a
               href="/resume.pdf"
               download="Palak_Chandak_Resume.pdf"
-              className="btn-shimmer text-black px-6 py-3 rounded-xl font-semibold flex items-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
+              className="btn-shimmer text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
             >
               <Download size={17} /> Resume
             </a>
@@ -191,7 +191,7 @@ const HeroSection = () => {
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
               <div
                 className="w-3 h-3 rounded-full bg-primary animate-orbit"
-                style={{ boxShadow: "0 0 12px hsl(45 93% 55%)" }}
+                style={{ boxShadow: "0 0 12px hsl(252 87% 67%)" }}
               />
             </div>
             <div className="absolute inset-8 rounded-full overflow-hidden border-2 border-primary/30 animate-pulse-glow shadow-3d">

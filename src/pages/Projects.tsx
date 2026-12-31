@@ -290,19 +290,18 @@ const allProjects: PortfolioProject[] = [
     subtitle: "Browser-Based Smart Fridge Inventory & Expiry Tracker",
     year: "2025",
     category: "Frontend / MVC",
-    rating: 3,
+    rating: 4,
     status: "Live",
     statusColor: "bg-green-400/20 text-green-400 border-green-400/30",
     tech: ["HTML5", "CSS3", "Vanilla JavaScript ES6+", "MVC Architecture", "LocalStorage API"],
     description:
-      "A browser-based smart fridge inventory and expiry tracker built with vanilla HTML, CSS, and JavaScript using the MVC architecture pattern. Features 3D fridge animation, real-time expiry simulation, and nutrition dashboard.",
+      "A browser-based smart kitchen assistant built in vanilla JavaScript with strict MVC separation — a 3D animated fridge, accelerated expiry simulation, recipe rescue for items about to expire, and a nutrition balance dashboard.",
     points: [
-      "3D fridge door open/close animation with inventory displayed inside",
-      "Real-time expiry simulation: 1 day = 10 seconds with auto popup alerts",
-      "Recipe suggestions for items expiring in 1 day, nutrition balance dashboard (7 food groups)",
-      "Auto-generated shopping list for expired/expiring/low stock items with CSV export",
-      "Kitchen stats: total units, waste rate %, items added/removed/expired across sessions",
-      "Dark/light mode, localStorage persistence, fully responsive — pure MVC, zero frameworks",
+      "3D fridge door open/close animation with live inventory shelves rendered inside",
+      "Accelerated expiry simulation (1 day = 10 seconds) with auto popup alerts and recipe suggestions for items expiring within a day",
+      "Nutrition balance dashboard across 7 food groups plus waste-rate and item-flow statistics",
+      "Auto-generated shopping lists for expired, expiring, and low-stock items with CSV export",
+      "Dark/light mode and localStorage persistence across sessions — pure MVC, zero frameworks",
     ],
     github: "https://github.com/palakchandak261/Smart-Fridge-System",
     imgSrc: "/projects/smart-fridge.png",
@@ -312,25 +311,21 @@ const allProjects: PortfolioProject[] = [
   {
     id: "red-light-override",
     title: "Smart Traffic Signal Optimizer",
-    subtitle: "Smart Traffic Signal Management System",
+    subtitle: "IoT Signal Control with ESP32 + React Dashboard",
     year: "2025",
     category: "Web App",
-    rating: 3,
+    rating: 4,
     status: "Live",
     statusColor: "bg-yellow-400/20 text-yellow-400 border-yellow-400/30",
-    tech: ["React.js", "Tailwind CSS", "Vite"],
-  
-  "description": "An IoT-enabled smart traffic signal management system that pairs an ESP32 hardware controller (IR sensors, RFID reader, 7-segment displays) with a React web dashboard for real-time adaptive traffic control, emergency vehicle priority, and red-light violation monitoring.",
-  "points": [
-    "IoT traffic signal system with ESP32 hardware and React dashboard",
-    "Real-time visual traffic simulation with WebSocket state sync",
-    "Override controls for emergency vehicle priority (RFID) and manual signal management",
-    "Adaptive signal timing based on live IR sensor traffic density inputs",
-    "Clean React-based responsive UI with hardware simulator mode"
-  ]
-
-
-    ,
+    tech: ["React.js", "Tailwind CSS", "Vite", "ESP32", "IR Sensors", "RFID Reader", "7-Segment Displays"],
+    description:
+      "An IoT-driven traffic management system pairing an ESP32 roadside controller — IR density sensors, RFID emergency tagging, 7-segment countdown timers — with a React dashboard for adaptive signal timing, emergency-vehicle preemption, and red-light violation monitoring.",
+    points: [
+      "Adaptive signal timing computed live from IR sensor traffic density on each approach",
+      "RFID-triggered emergency vehicle priority that safely overrides the normal signal cycle",
+      "React dashboard with visual traffic simulation, WebSocket state sync, and manual override controls",
+      "Red-light violation detection and hardware simulator mode for demos without the roadside unit",
+    ],
     github: "https://github.com/palakchandak261/red-light-override",
     imgSrc: "/projects/red-light.png",
     color: "from-red-400 to-rose-500",
@@ -345,14 +340,14 @@ const allProjects: PortfolioProject[] = [
     rating: 4,
     status: "Live",
     statusColor: "bg-blue-400/20 text-blue-400 border-blue-400/30",
-    tech: ["React.js", "Node.js", "MongoDB", "AI/ML", "NLP"],
+    tech: ["React.js", "Node.js", "MongoDB", "Express.js", "AI/ML", "NLP"],
     description:
-      "An AI-powered healthcare assistant that helps users understand medical insurance policies, navigate claims, and get personalized health guidance — making healthcare more accessible and transparent.",
+      "An AI-powered healthcare companion that decodes insurance policies, walks users through claims, and answers plain-language coverage questions — making insurance jargon, exclusions, and claim timelines genuinely understandable for ordinary users.",
     points: [
-      "AI-powered insurance policy analysis and claim guidance",
-      "Personalized health recommendations based on user profile",
-      "Natural language interface for complex insurance queries",
-      "Document parsing for insurance policy understanding",
+      "AI-driven policy analysis that summarizes coverage, exclusions, and claim eligibility",
+      "Natural-language Q&A interface for complex insurance and health queries",
+      "Document parsing for policy PDFs to extract terms, limits, and conditions",
+      "Personalized health guidance derived from the user's profile data",
     ],
     imgSrc: "/projects/medisure.png",
     color: "from-sky-400 to-blue-600",
@@ -451,7 +446,7 @@ const ProjectsPage = () => {
             {filtered.map((project) => (
               <div
                 key={project.id}
-                className="group glass border border-border rounded-2xl overflow-hidden transition-all duration-400 hover:-translate-y-3 card-3d"
+                className="group glass border border-border rounded-2xl overflow-hidden transition-all duration-400 hover:-translate-y-3 card-3d flex flex-col"
               >
                 {/* Image */}
                 <div className="relative h-48 overflow-hidden">
@@ -489,7 +484,7 @@ const ProjectsPage = () => {
                 </div>
 
                 {/* Content */}
-                <div className="p-5">
+                <div className="p-5 flex-1 flex flex-col">
                   <div className="flex items-center gap-2 mb-2">
                     <span className="text-xs text-primary font-medium bg-primary/10 px-2 py-0.5 rounded-md">
                       {project.category}
@@ -499,30 +494,25 @@ const ProjectsPage = () => {
                   <h3 className="font-display text-lg font-bold mb-1 group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-muted-foreground text-xs mb-4 leading-relaxed line-clamp-2">
+                  <p className="text-muted-foreground text-xs mb-4 leading-relaxed">
                     {project.description}
                   </p>
 
                   <ul className="space-y-1.5 mb-4">
-                    {project.points.slice(0, 3).map((point, i) => (
+                    {project.points.map((point, i) => (
                       <li key={i} className="text-xs text-muted-foreground flex gap-2">
                         <span className="text-primary mt-0.5 flex-shrink-0">▹</span>
-                        <span className="line-clamp-1">{point}</span>
+                        <span className="leading-relaxed">{point}</span>
                       </li>
                     ))}
                   </ul>
 
-                  <div className="flex flex-wrap gap-1.5 pt-3 border-t border-border">
-                    {project.tech.slice(0, 5).map((t) => (
+                  <div className="mt-auto flex flex-wrap gap-1.5 pt-3 border-t border-border">
+                    {project.tech.map((t) => (
                       <span key={t} className="text-xs bg-secondary text-primary font-medium px-2 py-0.5 rounded-md">
                         {t}
                       </span>
                     ))}
-                    {project.tech.length > 5 && (
-                      <span className="text-xs bg-secondary text-muted-foreground px-2 py-0.5 rounded-md">
-                        +{project.tech.length - 5}
-                      </span>
-                    )}
                   </div>
                 </div>
               </div>

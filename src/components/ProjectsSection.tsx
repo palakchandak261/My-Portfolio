@@ -216,6 +216,65 @@ const projects = [
     featured: false,
     rating: 4,
   },
+  {
+    id: "smart-fridge",
+    title: "Smart Kitchen System",
+    subtitle: "Browser-Based Inventory & Expiry Tracker",
+    year: "2025",
+    category: "Frontend / MVC",
+    tech: ["HTML5", "CSS3", "JavaScript ES6+", "MVC", "LocalStorage"],
+    description: "A browser-based smart kitchen assistant built in vanilla JavaScript with strict MVC separation — a 3D animated fridge, accelerated expiry simulation, recipe rescue for expiring items, and a nutrition dashboard.",
+    points: [
+      "3D fridge door animation with live inventory shelves rendered inside",
+      "Accelerated expiry simulation (1 day = 10s) with popup alerts and recipe suggestions for items expiring soon",
+      "Auto-generated shopping lists with CSV export, waste-rate stats, and nutrition balance across 7 food groups",
+    ],
+    github: "https://github.com/palakchandak261/Smart-Fridge-System",
+    imgSrc: "/projects/smart-fridge.png",
+    color: "from-teal-400 to-green-500",
+    icon: "🥬",
+    featured: false,
+    rating: 4,
+  },
+  {
+    id: "red-light-override",
+    title: "Smart Traffic Signal Optimizer",
+    subtitle: "IoT Signal Control + React Dashboard",
+    year: "2025",
+    category: "Web App",
+    tech: ["React.js", "Tailwind CSS", "Vite", "ESP32", "IR Sensors", "RFID"],
+    description: "An IoT-driven traffic management system pairing an ESP32 roadside controller — IR density sensors, RFID emergency tagging, 7-segment timers — with a React dashboard for adaptive timing, emergency preemption, and violation monitoring.",
+    points: [
+      "Adaptive signal timing computed from live IR sensor traffic density per approach",
+      "RFID-triggered emergency-vehicle priority that overrides normal signal cycles",
+      "React dashboard with visual traffic simulation, manual override controls, and violation alerts",
+    ],
+    github: "https://github.com/palakchandak261/red-light-override",
+    imgSrc: "/projects/red-light.png",
+    color: "from-red-400 to-rose-500",
+    icon: "🚦",
+    featured: false,
+    rating: 4,
+  },
+  {
+    id: "medisure",
+    title: "MediSure",
+    subtitle: "AI-Powered Healthcare & Insurance Assistant",
+    year: "2026",
+    category: "AI / Healthcare",
+    tech: ["React.js", "Node.js", "MongoDB", "AI/ML", "NLP"],
+    description: "An AI-powered healthcare companion that decodes insurance policies, walks users through claims, and answers plain-language coverage questions — making insurance jargon and claim timelines understandable for ordinary users.",
+    points: [
+      "AI-driven policy analysis that summarizes coverage, exclusions, and claim eligibility",
+      "Natural-language Q&A for complex insurance and health queries",
+      "Document parsing for policy PDFs with personalized health guidance from user profile data",
+    ],
+    imgSrc: "/projects/medisure.png",
+    color: "from-sky-400 to-blue-600",
+    icon: "🏥",
+    featured: false,
+    rating: 4,
+  },
 ];
 
 const StarRating = ({ rating }: { rating: number }) => (
@@ -349,10 +408,10 @@ const ProjectsSection = () => (
           to="/projects"
           className="inline-flex items-center gap-2.5 btn-shimmer text-white px-9 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5 transition-transform duration-200"
         >
-          View All 12 Projects <ArrowRight size={18} />
+          Explore Project Archive <ArrowRight size={18} />
         </Link>
         <p className="text-xs text-muted-foreground mt-3 opacity-70">
-          Full project archive including Smart Kitchen System, Red Light Override &amp; MediSure
+          Browse every project with category filters and full technical breakdowns
         </p>
       </div>
     </div>
